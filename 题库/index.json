@@ -1,6 +1,6 @@
 {
- "name": "北京高考真题题库（2011-2026 可选年份 · 按题拆解）",
- "desc": "由 kun 仓库「北京高考真题/Word版」33 份 docx 逐题拆解生成；数学物理公式在 PDF→Word 转换中有失真，公式题需对照原卷。",
+ "name": "北京高考真题题库（2022-2026 北京卷 · 语数英物化生 · 按题拆解）",
+ "desc": "由「北京高考真题/Word版」33 份 docx 逐题拆解生成，共 629 题；完整卷面另见 题库/原卷（30 套 PDF，497 页）。数学物理公式在 PDF→Word 转换中有失真，公式题需对照原卷。",
  "updated": "2026-12-26",
  "schema": "每题字段：id/year/subject/questionNo/type/stem/options/answer/analysis/knowledge/verified/source/needsFigure",
  "verifiedRule": "verified=false 表示答案是从卷面自动匹配的，未人工核对；调用方默认只检索 verified=true",
