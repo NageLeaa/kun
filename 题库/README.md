@@ -70,3 +70,40 @@ qs = [q for q in bank if q["year"] == 2025 and q["subject"] == "数学"]
 ```
 
 配合 `gaokao-mcp-server`（高三备考大屏 MCP）：把本目录路径填进 `bank_github_config` 的 `path`（默认 `题库`），再调 `bank_pull` 一键拉进来。
+
+---
+
+## 原卷（`题库/原卷/`）
+
+只拆成 JSON 不够——PDF 转 Word 转文字这一路，数学物理的公式会碎掉（`{x \mid 2x-1>5}` 变成 `{2 1 5}M x x N` 这类）。所以完整卷面单独放一份，讲题前先看原卷。
+
+- **30 套**：2022–2026 × 语文 数学 英语 物理 化学 生物，每科 5 套
+- **497 页**，约 45 MB，全部含答案解析
+- 命名 `{年份}-{科目}.pdf`，例 `2025-数学.pdf`
+- `papers.json`：清单，字段 `year / subject / file / pages / kb / textLayer / sourceName / url`
+- 来源：高考直通车北京卷专题（app.gaokaozhitongche.com），2026 英语、生物两套由本地 docx 转 PDF 补齐
+
+| 科目 | 套数 | 页数 |
+|---|---|---|
+| 语文 | 5 | 62 |
+| 数学 | 5 | 101 |
+| 英语 | 5 | 82 |
+| 物理 | 5 | 90 |
+| 化学 | 5 | 90 |
+| 生物 | 5 | 72 |
+| **合计** | **30** | **497** |
+
+已知短板：
+
+- `2022-生物.pdf`、`2025-数学.pdf` 是纯图片型，没有文字层（能看不能复制文字）
+- 数学、物理的文字层虽然存在，但公式顺序错乱，只适合"定位到第几页"，不适合复制题干
+- 页眉可能带来源站水印，正式引用请以官方出版物为准
+
+MCP 用法（`gaokao-mcp-server` 28 工具版）：
+
+```text
+paper_list(subject="数学")             # 5 套 / 101 页
+paper_open(year=2025, subject="数学", page=3)
+```
+
+本地使用：把本目录整体下载到 MCP 程序目录下的 `papers/`（与 `gaokao-mcp-server.exe` 同级），`paper_list` / `paper_open` 默认读那里。
