@@ -1,0 +1,2798 @@
+[
+ {
+  "id": "math-2022-bj-1",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 1,
+  "type": "解答",
+  "knowledge": [
+   "集合"
+  ],
+  "difficulty": "中",
+  "stem": "、选择题共10小题，每小题4分，共40分在每小题列出的四个选项中，\n选出符合题目要求的一项.上高考\n\n已知全集U={α-3<x<3)，集合A=(α-2<x≤1)，则,A=（",
+  "options": [
+   "A. (-2,1) B. (-3,-2)U[1,3) C. [-2,1]D. (-3, -2JU(1,3)"
+  ],
+  "answer": "D",
+  "rubric": [],
+  "analysis": "利用补集的定义可得正确的选项.\n由补集定义可知：A=(α|-3<x≤-2或1<<3)，即,A=(-3,-2]U(1,3)，\n故选：D.",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": false,
+  "tags": [
+   "集合"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2022-bj-2",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 2,
+  "type": "解答",
+  "knowledge": [
+   "复数"
+  ],
+  "difficulty": "中",
+  "stem": "、选择题共10小题，每小题4分，共40分在每小题列出的四个选项中，\n选出符合题目要求的一项.上高考\n\n若复数z满足i·z=3-4i，则z=（",
+  "options": [
+   "A. 1 B. 5 c. 7 D. 25"
+  ],
+  "answer": "B",
+  "rubric": [],
+  "analysis": "利用复数四则运算，先求出z，再计算复数的模，\n3-4i(3 - 4i)(-i)\n由题意有Z：-4-3i,故[z=(-4) +(-3) =5.\ni(-i)\n故选：B.",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": false,
+  "tags": [
+   "复数"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2022-bj-3",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 3,
+  "type": "解答",
+  "knowledge": [
+   "待标注"
+  ],
+  "difficulty": "中",
+  "stem": "、选择题共10小题，每小题4分，共40分在每小题列出的四个选项中，\n选出符合题目要求的一项.上高考\n\n若直线2x+y-1=0是圆(x-α）²+y²=1的一条对称轴，则α=（",
+  "options": [
+   "A. B. c. 1 D. -1"
+  ],
+  "answer": "A",
+  "rubric": [],
+  "analysis": "若直线是圆的对称轴，则直线过圆心，将圆心代入直线计算求解.\n由题可知圆心为（a,O)，因为直线是圆的对称轴，所以圆心在直线上，即\n2a+0-1=0，解得a：\n上高者上高考上高考\n故选：A.",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": true,
+  "tags": [
+   "待标注"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2022-bj-4",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 4,
+  "type": "解答",
+  "knowledge": [
+   "函数与方程"
+  ],
+  "difficulty": "中",
+  "stem": "、选择题共10小题，每小题4分，共40分在每小题列出的四个选项中，\n选出符合题目要求的一项.上高考\n\n已知函数f(a) 1+2*则对任意实数x，有（",
+  "options": [
+   "A. f(- x)+ f(x)= 0 B. f(-x)-f(x)=0 c. f(-x)+f(α)=1 D. f(-x)-f(α)="
+  ],
+  "answer": "C",
+  "rubric": [],
+  "analysis": "直接代入计算，注意通分不要计算错误\nf(-x)+f(x)=1，故A错误，C正确\n1+2-1+2*1+2*1+2*\n2 -1\nf(-x)-f(x)不是常数，故BD\n1+2-x 1+2*1+2 1+2*2* +1 2* +1\n错误；\n故选：C.",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": true,
+  "tags": [
+   "函数与方程"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2022-bj-5",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 5,
+  "type": "选择",
+  "knowledge": [
+   "导数",
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "、选择题共10小题，每小题4分，共40分在每小题列出的四个选项中，\n选出符合题目要求的一项.上高考\n\n已知函数f(α)=cos²x-sin²x，则（",
+  "options": [
+   "A. (x)在上单调递减B. J(x)在上单调递增上高考 4'12 7元",
+   "C. J(x)在上单调递减D. f(t)在上单调递增 4'12"
+  ],
+  "answer": "C",
+  "rubric": [],
+  "analysis": "化简得出f（x）=cos2x，利用余弦型函数的单调性逐项判断可得出合适的选项.\n因为f(x)= cos²x-sin²x=cos 2x.\n对于A选项，当->x>时，>x7>1-则f(αx)在上单调递增，\nA错;\n对于B选项，当时,则f(x)在上不单调，B错；\n12 4'12\n当0<<0<2x 2元0,\n对于C选项，时，则(x)在上单调递减，C对；\n7元7元7元\n对于D选项，<2x则f(x)在上不单调，D错.\n12 4'12\n故选：C.\n堂上高者",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": false,
+  "tags": [
+   "导数",
+   "三角函数"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2022-bj-6",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 6,
+  "type": "选择",
+  "knowledge": [
+   "导数",
+   "数列"
+  ],
+  "difficulty": "中",
+  "stem": "、选择题共10小题，每小题4分，共40分在每小题列出的四个选项中，\n选出符合题目要求的一项.上高考\n\n设(an}是公差不为0的无穷等差数列，则\"{an}为递增数列\"是\"存在正整数N。，当\nn>N。时，an>0\"的（",
+  "options": [
+   "A. 充分而不必要条件B.必要而不充分条件",
+   "C. 充分必要条件D.既不充分也不必要条件"
+  ],
+  "answer": "C",
+  "rubric": [],
+  "analysis": "设等差数列(an}的公差为d，则d0，利用等差数列的通项公式结合充分条件、上高考\n必要条件的定义判断可得出结论.\n设等差数列(a}的公差为d，则d≠0，记[x]为不超过x的最大整数.\n若(an}为单调递增数列，则d>0，\n若α≥0，则当n≥2时，n>α≥0；若α<0，则a=α+(n-1)d,\n由a,=α+(n-1)d>0可得n>1-，取N。=[1-|+1,则当n>N。时，a,>0,\n所以，“{an}是递增数列\"→“存在正整数N。，当n>N。时，a,>0\"；\n若存在正整数N。，当n>N。时，a,>0，取keN且k>N。，α>0,上高考\n假设d<0,令a,=α +(n-k)d<0可得n>k-，且k->k,\n当n>\n数列.\n所以，“{a}是递增数列\"“存在正整数N。，当n>N。时，a,>0\"\n所以，“{a}是递增数列\"是“存在正整数N。，当n>N。时，a,>0\"的充分必要条件.\n故选：C.\n高考",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": false,
+  "tags": [
+   "导数",
+   "数列"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2022-bj-7",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 7,
+  "type": "选择",
+  "knowledge": [
+   "待标注"
+  ],
+  "difficulty": "中",
+  "stem": "、选择题共10小题，每小题4分，共40分在每小题列出的四个选项中，\n选出符合题目要求的一项.上高考\n\n在北京冬奥会上，国家速滑馆冰丝带”使用高效环保的二氧化碳跨临界直冷制冰技术，\n为实现绿色冬奥作出了贡献如图描述了一定条件下二氧化碳所处的状态与T和1gP的关\n系，其中T表示温度，单位是K；P表示压强，单位是bar，下列结论中正确的是（\n堂上高考堂上高考堂上高考\nIgP\n4-\n固态\n超临界状态\n液态\n2-\n气态\n200 250 300 350 400",
+  "options": [
+   "A. 当T=220，P=1026时，二氧化碳处于液态",
+   "B. 当T=270，P=128时，二氧化碳处于气态",
+   "C. 当T=300，P=9987时，二氧化碳处于超临界状态",
+   "D. 当T=360，P=729时，二氧化碳处于超临界状态"
+  ],
+  "answer": "D",
+  "rubric": [],
+  "analysis": "根据T与lgP的关系图可得正确的选项\n当T=220，P=1026时，lgP>3，此时二氧化碳处于固态，故A错误堂上高考\n当T=270，P=128时，2<lgP<3，此时二氧化碳处于液态，故B错误.\n当T=300，P=9987时，1gP与4非常接近，故此时二氧化碳处于固态，\n另一方面，T=300时对应的是非超临界状态，故C错误\n当T=360，P=729时，因2<1gP<3，故此时二氧化碳处于超临界状态，故D正确\n故选：D",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": false,
+  "tags": [
+   "待标注"
+  ],
+  "needsFigure": true
+ },
+ {
+  "id": "math-2022-bj-8",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 8,
+  "type": "解答",
+  "knowledge": [
+   "待标注"
+  ],
+  "difficulty": "中",
+  "stem": "、选择题共10小题，每小题4分，共40分在每小题列出的四个选项中，\n选出符合题目要求的一项.上高考\n\n若(2x-1)*=agx* +agx +a,x +ax+ao,则a+a, +a, = (",
+  "options": [
+   "A. 40 B. 41 C. -40 D. -41"
+  ],
+  "answer": "B",
+  "rubric": [],
+  "analysis": "利用赋值法可求α+α,+α的值\n令x=l，则a+a+a++=l，\n令x=-1, 则a -α, +a -α +a=(-3) =81,\n1+81= 41,\n故a +a, +a=\n故选：B.\n上高考堂上高考堂上高考\n上高者",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": false,
+  "tags": [
+   "待标注"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2022-bj-9",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 9,
+  "type": "选择",
+  "knowledge": [
+   "集合",
+   "立体几何"
+  ],
+  "difficulty": "中",
+  "stem": "、选择题共10小题，每小题4分，共40分在每小题列出的四个选项中，\n选出符合题目要求的一项.上高考\n\n已知正三棱锥P-ABC的六条棱长均为6，S是△ABC及其内部的点构成的集合．设集\n合T=(QeSPQ≤5)，则T表示的区域的面积为（",
+  "options": [
+   "A. 3元D. 3元",
+   "B. 元C. 2元"
+  ],
+  "answer": "B",
+  "rubric": [],
+  "analysis": "求出以P为球心，5为半径的球与底面ABC的截面圆的半径后可求区域的面积.\n设顶点P在底面上的投影为O，连接BO，则O为三角形ABC的中心，\n且 BO=-×6×2/5，故PO=/36-12=2V6\n因为PQ=5，故OQ=1，\n故S的轨迹为以O为圆心，1为半径的圆，\n而三角形ABC内切圆的圆心为O，半径为×36\n3×6\n故S的轨迹圆在三角形ABC内部，故其面积为元\n故选：B",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": false,
+  "tags": [
+   "集合",
+   "立体几何"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2022-bj-10",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 10,
+  "type": "解答",
+  "knowledge": [
+   "三角函数",
+   "函数与方程"
+  ],
+  "difficulty": "中",
+  "stem": "、选择题共10小题，每小题4分，共40分在每小题列出的四个选项中，\n选出符合题目要求的一项.上高考\n\n在<ABC中，AC=3,BC=4,ZC=90°.P为△ABC所在平面内的动点，且PC=1，\n则PA.PB的取值范围是（",
+  "options": [
+   "A. [-5,3]B. [-3,5]C. [-6,4]D. [-4,6]"
+  ],
+  "answer": "D",
+  "rubric": [],
+  "analysis": "依题意建立平面直角坐标系，设P(cos,sinの)，表示出PA，PB，根据数量积\n的坐标表示、辅助角公式及正弦函数的性质计算可得；\n解：依题意如图建立平面直角坐标系，则C(0,0)，A(3,0)，B(0,4)，\n因为PC=1，所以P在以C为圆心，1为半径的圆上运动，\n设 P(cos 0,sin0), e[0,2元] ,\n所以 PA=(3-cos G,-sin), PB=(-cos ,4-sin ),\n所以 PA.PB =(-cos )×(3-cos O)+(4 -sin O)×(-sin O)\n=cos?0-3cos0-4sin0+sin?0\n=1-3cos0-4sin0\n=1-5sin(0+の)，其中 sinβ=COS=\n因为-1≤sin(α+)≤1,所以-4≤1-5sin(+)≤6,即 PA.PBe[-4,6];\n故选：D",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": false,
+  "tags": [
+   "三角函数",
+   "函数与方程"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2022-bj-11",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 11,
+  "type": "解答",
+  "knowledge": [
+   "圆锥曲线",
+   "函数与方程"
+  ],
+  "difficulty": "中",
+  "stem": "函数f(x)=二+/1-x的定义域是",
+  "options": [],
+  "answer": "-3",
+  "rubric": [],
+  "analysis": "堂上高考堂上高考堂上高考\n根据偶次方根的被开方数非负、分母不为零得到方程组，解得即可；\n[1-x≥0\n解：因为f(x)=+V1-x，所以，解得x≤1且x±0，\n故函数的定义域为(-00,0)U(0,1];\n故答案为：（-0,0)(0,1)\n=1的渐近线方程为y=±\n首先可得m<0，即可得到双曲线的标准方程，从而得到α、b，再跟渐近线方程\n得到方程，解得即可；\n解：对于双曲线y?+一=1，所以m<0，即双曲线的标准方程为y2=1,\n-m\n则a=1，b=/-m，又双曲线y2 V3\n1的渐近线方程为V=±\n所以解得m= -3;\nV-m\n故答案为：-3",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": true,
+  "tags": [
+   "圆锥曲线",
+   "函数与方程"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2022-bj-13",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 13,
+  "type": "解答",
+  "knowledge": [
+   "三角函数",
+   "函数与方程"
+  ],
+  "difficulty": "中",
+  "stem": "若函数f(x)= Asinx-V3cosx的一个零点为则A=",
+  "options": [],
+  "answer": "0.1②. -2",
+  "rubric": [],
+  "analysis": "高考\n12\n计算即可.\nV3 V3\n：f(\"0,:A=1\n:: f(x)= sin x -/3 cos x=2sin(x -\n= 2sin(-2sin\n12\n上高者上高考上高考\n故答案为：1，-V2\n-ax+1, x<a,",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": false,
+  "tags": [
+   "三角函数",
+   "函数与方程"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2022-bj-14",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 14,
+  "type": "解答",
+  "knowledge": [
+   "导数",
+   "函数与方程"
+  ],
+  "difficulty": "中",
+  "stem": "设函数f(x)=若()存在最小值，则α的一个取值为\n[(x-2), x≥a.\n的最大值为",
+  "options": [],
+  "answer": "①.0（答案不唯一）2.1",
+  "rubric": [],
+  "analysis": "根据分段函数中的函数y=-ax+1的单调性进行分类讨论，可知，α=0符合条件，\na<0不符合条件，α>0时函数y=-ax+1没有最小值，故f(x)的最小值只能取y=(x-2)\n的最小值，根据定义域讨论可知-α²+1≥0或-α²+1≥(α-2)，解得 0<α≤1.\n0>x\"\n解：若a=0时，f(x)={(x-2),x≥0* . (x)mm =0;\n若a<0时，当x<a时，f(x)=-ax+1单调递增，当x→-00时，f(α)→-00，故f(x)没\n有最小值，不符合题目要求；\n若α>0时,\n当x<α时，f(x)=-ax+1单调递减，f(x)>f(a)=-α²+1,\n(0<a<2)\n当x>a时，f(x)min =\n(a-2)(α≥2)\n: -α²+1≥0或-α²+1≥(a-2)?,\n解得0<a≤l,\n综上可得0≤a≤l；\n故答案为：0（答案不唯一），1",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": true,
+  "tags": [
+   "导数",
+   "函数与方程"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2022-bj-15",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 15,
+  "type": "解答",
+  "knowledge": [
+   "导数",
+   "数列"
+  ],
+  "difficulty": "中",
+  "stem": "已知数列a}各项均为正数，其前n项和S,满足a,·S,=9(n=1,2,）．给出下列四\n个结论：\n①{a}的第2项小于3;②{a}为等比数列;\n③(a}为递减数列;①{a,}中存在小于的项.\n100\n其中所有正确结论的序号是",
+  "options": [],
+  "answer": "①③④",
+  "rubric": [],
+  "analysis": "推导出a,求出、a的值，可判断①；利用反证法可判断②④；利\nan\"p\n用数列单调性的定义可判断③\n由题意可知，VnEN*，a,>O,\n当n=1时，α=9，可得α=3；\n当n≥2时，由S,可得 S,两式作差可得a\nan-1 an-\"p\n所以，2=3，整理可得α+3a2-9=0，\nan-1 an\n3J5-3\n因为α,>0，解得a<3，①对；\n81\n假设数列(an}为等比数列，设其公比为q，则α =α，即\n所以，S=S,S，可得α(1+)=α(1+q+q），解得q=0，不合乎题意，\n故数列an不是等比数列，②错；\n当n≥2时，an>0，可得a,<an-1，所以，数列(an}为递减数\nan an-1 anan-1\n列，③对；\n假设对任意的nEN*，≥100000x=1000,\n100 100\n所以，100与假设矛盾，假设不成立，④对.\n1000\n故答案为：①③④\n关键点点睛：本题在推断②④的正误时，利用正面推理较为复杂时，可采用反证法\n来进行推导",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": false,
+  "tags": [
+   "导数",
+   "数列"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2022-bj-16",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 16,
+  "type": "解答",
+  "knowledge": [
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "在AABC中，sin 2C=3sin C.\n(1) 求ZC;\n（2）若b=6，且^ABC的面积为6V3，求^ABC的周长",
+  "options": [],
+  "answer": "（1）",
+  "rubric": [],
+  "analysis": "(2) 6+6V3\n（1）利用二倍角的正弦公式化简可得cosC的值，结合角C的取值范围可求得角C\n的值；\n上高\n（2）利用三角形的面积公式可求得α的值，由余弦定理可求得C的值，即可求得△ABC的\n周长.\n解：因为Ce(0,元），则sinC>0，由已知可得V3sinC=2sinCcosC，\n可得cosC-因此，\n解：由三角形的面积公式可得S absin C=a=6/，解得α=4/3\n=12, ..c=2/3,\n所以，^ABC的周长为α+b+c=6/+6.",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": false,
+  "tags": [
+   "三角函数"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2022-bj-17",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 17,
+  "type": "解答",
+  "knowledge": [
+   "立体几何",
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "如图，在三棱柱ABC-A,B,C,中，侧面BCC,B,为正方形，平面BCC,B,I平面ABB,A，\nAB=BC=2，M，N分别为AB，AC的中点.\n高考\n上高者\n(1）求证：MN//平面BCC,Bi；\n（2）再从条件①、条件②这两个条件中选择一个作为已知，求直线AB与平面BMN所成角\n的正弦值.\n条件①：ABIMN；上高考\n条件②：BM=MN\n注：如果选择条件①和条件②分别解答，按第一个解答计分，",
+  "options": [],
+  "answer": "（1）见解析（2）见解析",
+  "rubric": [],
+  "analysis": "（1）取AB的中点为K，连接MK,NK，可证平面MKN平面CBB,Ci，从而可\n证MN//平面CBB,C\n（2）选①②均可证明BB工平面ABC，从而可建立如图所示的空间直角坐标系，利用空\n掌上高上高考上高考\n间向量可求线面角的正弦值，\n取AB的中点为K，连接MK,NK，\n由三棱柱ABC-AB,C,可得四边形ABB,A为平行四边形，\n而 B,M = MA,BK = KA, 则 MK//BB,,\n而MKα平面CBB,CI，BB,C平面CBB,C，故MKI平面CBB,C，\n而CN=NA,BK=KA，则NK//BC，同理可得NK//平面CBB,C,，\n而 NKΛ MK = K,NK,MK 平面 MKN,\n故平面MKN//平面CBB,C，而MNc平面MKN，故MN//平面CBB,C，\n因为侧面CBB,C为正方形，故CB工BB，\n而CB平面CBB,C，平面CBB,C1平面ABB,A，\n平面CBB,C,Q平面ABB,A=BB，故CB工平面ABB,A，\n因为NK//BC，故NK1平面ABB,A，\n因为ABI平面ABB,A，故NK工AB，\n若选①，则ABIMN，而NKIAB，NKΛMN=N,\n故ABI平面MNK，而MKC平面MNK，故ABIMK，\n所以AB工BB,，而CB工BB，CBQAB=B，故BB,1平面ABC，\n故可建立如所示的空间直角坐标系，则B(0,0,0),A(0,2,0),N(1,1,0),M(0,1,2)，\n故 BA=(0,2,0), BN =(1,1,0), BM =(0,1,2),\n设平面BNM的法向量为n=(x,Jy,z)，\nn.BN=0 x+y=0\n从而\n[n.BM =0\n设直线AB与平面BNM所成的角为O，则\nsin G =|cos(n, AB) 4-2\n2×33\n若选②，因为NK//BC，故NK工平面ABB,A，而KM平面MKN，\n故NKIKM，而B,M=BK=1,NK=1，故B,M=NK，\n而B,B=MK=2，MB=MN，故BB,M=MKN,\n所以ZBB,M= ZMKN =90°，故AB, BB,,\n而CBBB,，CBQAB=B，故BB,I平面ABC,\n故可建立如所示的空间直角坐标系，则B(0,0,0),A(0,2,0),N(1,1,0),M(0,1,2)，\n故 BA =(0,2,0),BN =(1,1,0), BM =(0,1,2),\n设平面BNM的法向量为n=(x,y,z),\nn.BN = 0 x+y=0\n从而取 z =-1,则n =(-2,2,-1),\nn.BM =0[y+2z=0'\n设直线AB与平面BNM所成的角为θ，则\nsin =cos (n, AB)\n2×3\nZA\nBi\n高考",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": false,
+  "tags": [
+   "立体几何",
+   "三角函数"
+  ],
+  "needsFigure": true
+ },
+ {
+  "id": "math-2022-bj-18",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 18,
+  "type": "解答",
+  "knowledge": [
+   "概率统计"
+  ],
+  "difficulty": "中",
+  "stem": "在校运动会上，只有甲、乙、丙三名同学参加铅球比赛，比赛成绩达到9.50m以上（含\n9.50m）的同学将获得优秀奖为预测获得优秀奖的人数及冠军得主，收集了甲、乙、丙\n以往的比赛成绩，并整理得到如下数据（单位：m）：\n甲：9.80,9.70，9.55，9.54，9.48，9.42，9.40，935,9.30,9.25;\n乙：9.78，9.56，9.51，9.36，9.32，9.23;\n丙：9.85，9.65，9.20，9.16.\n假设用频率估计概率，且甲、乙、丙的比赛成绩相互独立.\n（1）估计甲在校运动会铅球比赛中获得优秀奖的概率；\n（2）设X是甲、乙、丙在校运动会铅球比赛中获得优秀奖的总人数，估计X的数学期望E\n(X);\n（3）在校运动会铅球比赛中，甲、乙、丙谁获得冠军的概率估计值最大？（结论不要求证\n上高考上高考上高考\n明)",
+  "options": [],
+  "answer": "（1）0.4(2)",
+  "rubric": [],
+  "analysis": "(3）丙\n(1)由频率估计概率即可\n(2)求解得X的分布列，即可计算出X的数学期望\n(3)计算出各自获得最高成绩的概率，再根据其各自的最高成绩可判断丙夺冠的概率估上高考\n计值最大.\n由频率估计概率可得\n甲获得优秀的概率为0.4，乙获得优秀的概率为0.5，丙获得优秀的概率为0.5，\n故答案为0.4\n设甲获得优秀为事件A1,乙获得优秀为事件A2，丙获得优秀为事件A3\nP(X = 0) = P(A A, A) = 0.6×0.5 ×0.5 =\n20\nP(X = 1) = P(A A, A)+ P(A A, A) + P(A A,A)\n=0.4×0.5×0.5+0.6×0.5×0.5+0.6×0.5×0.5=\n20\nP(X = 2) = P(AA, A)+ P(A A,4)+ P(AA,4)\n=0.4×0.5×0.5+0.4×0.5×0.5+0.6×0.5×0.5=\n20\nP(X = 3) = P(AA, A ) = 0.4×0.5×0.5 =\n20\n:X的分布列为\n20 20 20 20\n: E(X)=0x+1x\n20 20 20 20\n丙夺冠概率估计值最大.\n上高考堂上高考堂上高考\n上高者\n因为铅球比赛无论比赛几次就取最高成绩.比赛一次，丙获得9.85的概率为甲获得9.80\n的概率为乙获得9.78的概率为二.并且丙的最高成绩是所有成绩中最高的，比赛次数\n越多，对丙越有利.",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": true,
+  "tags": [
+   "概率统计"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2022-bj-19",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 19,
+  "type": "解答",
+  "knowledge": [
+   "圆锥曲线"
+  ],
+  "difficulty": "中",
+  "stem": "已知圆：\n（1）求椭圆E的方程；\n(2）过点P(-2,1)作斜率为k的直线与椭圆E交于不同的两点B，C，直线AB，AC分别与\nx轴交于点M，N，当|MN=2时，求的值",
+  "options": [],
+  "answer": "（1）+y2 =1",
+  "rubric": [],
+  "analysis": "(2) k=-4\n[b=1\n（1）依题意可得}2c=2/3，即可求出α，从而求出椭圆方程；\nc² =α²-b?高考\n（2）首先表示出直线方程，设B(x,J）、C(2,J），联立直线与椭圆方程，消元列出韦\n达定理，由直线AB、AC的方程，表示出Xm、X，根据MN=-Xu|得到方程，解\n得即可；\n解：依题意可得b=1，2c=2/，又c²=α²-b²，\n所以α=2，所以椭圆方程为+y? =1;\n解：依题意过点P(-2,1)的直线为-1=k(x+2)，设B(,J)、C(z,J2)，不妨令上高考\n-2≤X<X,≤2,\ny-1=k(x+2)\n，消去y整理得(1+4k²)x²+(16k²+8k)x+16k²+16k=0,\n+y?=1\n所以△=(16k²+8k)-4(1+4k²)(16k²+16k)>0，解得k<0,\n16k²+8k 16k² +16k\n所以x +x=\n1+ 4k? 1+4k²\nx，令y=0，解得Xm\n1-y1\n令J=0，解得\nx2 1- y2\n所以|MN|=[-Xml\n1-2 1-y\n1-[k(x, +2)+1]1-[k(x +2)+1]\n-k(x, +2) k( +2)\n(x, +2)x -x,(x +2)\nk(x +2)(x +2)\n215 -xl\n=2,\n[(x +2)( +2)高考\n所以-x2=(x2 +2)(x +2),\n即/( +) - 4xx =[[ +2( +x)+4]\n16k² +8k 16k²+16k 16k² +16k 16k² +8k\n1+4k? 1+4k2 1+4k? 1+4k2\n[(2++)++(18+ z491)z-491+ ,491]\n1+4k2\n整理得8/-=4，解得=-4堂上高考",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": false,
+  "tags": [
+   "圆锥曲线"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2022-bj-20",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 20,
+  "type": "解答",
+  "knowledge": [
+   "导数",
+   "不等式"
+  ],
+  "difficulty": "中",
+  "stem": "已知函数f(x)=e ln(1+x)\n(1）求曲线y=f(α)在点（O,f(O)）处的切线方程；\n(2）设g(αx)=f(α)，讨论函数g(x)在[0,+o0)上的单调性；\n(3）证明：对任意的s,tE(0,+oo)，有f(s+t)>f(s)+f(t).",
+  "options": [],
+  "answer": "（1）J=x",
+  "rubric": [],
+  "analysis": "(2）g(x)在[0,+oo）上单调递增.\n上高者堂上高考堂上高考\n（3）证明见解析\n（1）先求出切点坐标，在由导数求得切线斜率，即得切线方程；\n（2）在求一次导数无法判断的情况下，构造新的函数，再求一次导数，问题即得解；\n(3）令m(x)=f(x+t)-f(x)，(x,t>0)，即证m(x)>m(O)，由第二问结论可知m(x)在\n[0,+80）上单调递增，即得证.\n解： 因为f(x)=e° ln(1+x)，所以f(0)=0,\n即切点坐标为(0,0)，\n又 f(x)=e*(ln(1+x)+\n:切线斜率k=f(0)=1\n：切线方程为：J=x\n解： 因为g(αx)= f(x)=e'(ln(l+x)\n所以g(α)=e*(ln(1 +x)+\n1+x(1+x)\n令 h(α) = ln(1 + x) +\n1+x(1+x)\nx*+1\n则 h(x) :>0,\n1+x(1+x)?(1+x)*(x+D)\n:.h(x在[0,+o0)上单调递增，\n:. h(x) ≥h(0)=1> 0\n:g(x)>0在[0,+0)上恒成立,\ng(x)在[0,+o0)上单调递增.\n解：原不等式等价于f(s+t)-f(s)>f(t)-f(O)，\n令m(x)= f(x+t)-f(α), (x,t>0),\n即证m(αx)>m(0),\n: m(x)= f(x+t)- f(α)=e+* n(l+x+t)-e\" In(1+x),\ne++er\n+(1+x +I)l +r =(x),u-e* In(1+ x)=g(x+t)-g(x) ,\n1+x+t 1+x\n+(x+D)u),=(x)f =(αx)8()甲)在[0,+)上单调递增，\n1+x\n:. g(x+t)>g(x),\n:. m (x)>0\n:.m(α)在(0,+oo)上单调递增，又因为x,t>0,\n:m(x)>m(0)，所以命题得证.",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": false,
+  "tags": [
+   "导数",
+   "不等式"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2022-bj-21",
+  "subject": "数学",
+  "year": 2022,
+  "paper": "北京卷",
+  "questionNo": 21,
+  "type": "解答",
+  "knowledge": [
+   "数列"
+  ],
+  "difficulty": "中",
+  "stem": "已知Q:α,αz,,ak为有穷整数数列.给定正整数m，若对任意的nE(1,2,,m)，在\nQ中存在a,ai+1,ai+2,\"\"ai+j(j≥0)，使得a,+ai+1+ai+2++ai+j=n，则称Q为m-连\n续可表数列.\n（1）判断9：2,1,4是否为5－连续可表数列？是否为6-连续可表数列？说明理由；\n（2）若Q:a,az，\",a为8-连续可表数列，求证：k的最小值为4；\n3）若Q:α,α2，,α为20-连续可表数列，且α+a,++a<20，求证：≥7.",
+  "options": [],
+  "answer": "（1）是5－连续可表数列；不是6-连续可表数列.",
+  "rubric": [],
+  "analysis": "（2）证明见解析.（3）证明见解析.\n（1）直接利用定义验证即可；\n（2）先考虑k≤3不符合，再列举一个k=4合题即可；\n（3）k≤5时，根据和的个数易得显然不行，再讨论k=6时，由α+αz+·+α<20可\n知里面必然有负数，再确定负数只能是-1，然后分类讨论验证不行即可，\nα=l，α=2，α+a,=3，α,=4，α,+a,=5，所以Q是5-连续可表数列；易知，\n不存在i,j使得a,+ai1+…·+ai+,=6，所以Q不是6-连续可表数列.\n若k≤3设为9：a,b,c,则至多a+bb+c,a+b+c,a,b,c，6个数字，没有8个，矛盾；上高考\n当=4时,数列Q:1,4,1,2，满足=1，a=2，,+a=3，,=4，α+,=5,\nα+a, +a,=6, a, +a,+a, =7, a +a, +a, +a =8, .kmin =4.\nQ:α,az,\",，若i=j最多有种，若ij，最多有C种，所以最多有\nk(k+1)种，\nk+C\n5(5+1)\n若≤5，则,z,\"\",a至多可表=15个数，矛盾，\n而a+b+c+d+e+f<20，所以其中有负的，从而a,b,c,d,e,可表1~20及那个负数（恰\n21个)，这表明α～中仅一个负的，没有0，且这个负的在α～f中绝对值最小，同时α～\n中没有两数相同设那个负数为-m(m≥l），\n则所有数之和≥m+1+m+2++m+5-m=4m+15，4m+15≤19=m=1,上高考\na,b,c,d,e,f={-1,2,3,4,5,6}，再考虑排序，排序中不能有和相同，否则不足20个，\n：1=-1+2（仅一种方式），\n.-1与2相邻，\n若-1不在两端，则\"x，-1,2，一一一\"形式，\n若x=6，则5=6+(-1）（有2种结果相同，方式矛盾），\n：.x≠6，同理x5,4,3，故-1在一端，不妨为\"-1,2,4,B,C,D\"形式，\n若A=3，则5=2+3（有2种结果相同，矛盾），A=4同理不行，\nA=5，则6=-1+2+5（有2种结果相同，矛盾），从而A=6，\n由于7=-1+2+6，由表法唯一知3,4不相邻，、\n故只能1,2,6,3,5,4，①或-1,2,6,4,5,3，②\n这2种情形，\n对①：9=6+3=5+4，矛盾，\n对②：8=2+6=5+3，也矛盾，综上k±6\n.k≥7.\n关键点晴，先理解题意，是否为M－可表数列核心就是是否存在连续的几项（可\n以是一项）之和能表示从1到m中间的任意一个值本题第二问k≤3时，通过和值可能个\n数否定k≤3；第三问先通过和值的可能个数否定k≤5，再验证k=6时，数列中的几项如\n果符合必然是（-1,2,3,4,5,6)的一个排序，可验证这组数不合题.",
+  "source": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2022",
+  "verified": false,
+  "tags": [
+   "数列"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-1",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 1,
+  "type": "选择",
+  "knowledge": [
+   "集合"
+  ],
+  "difficulty": "中",
+  "stem": "题目要求的一项.\n\n已知集合{2 0},{1 0}M x x N x x∣∣，则M N（）",
+  "options": [
+   "A. {2 1}x x∣",
+   "B. {2 1}x x∣",
+   "C. {2}x x ∣",
+   "D. {1}x x ∣"
+  ],
+  "answer": "A",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "集合"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-2",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 2,
+  "type": "选择",
+  "knowledge": [
+   "复数"
+  ],
+  "difficulty": "中",
+  "stem": "题目要求的一项.\n\n在复平面内，复数z 对应的点的坐标是( 1, 3)，则z 的共轭复数z （）",
+  "options": [
+   "A. 1 3i",
+   "B. 1 3i",
+   "C. 1 3i",
+   "D. 1 3i"
+  ],
+  "answer": "D",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "复数"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-3",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 3,
+  "type": "选择",
+  "knowledge": [
+   "向量"
+  ],
+  "difficulty": "中",
+  "stem": "题目要求的一项.\n\n已知向量a b\n，满足(2,3),( 2,1) a b a b，则2 2||||a b（）",
+  "options": [
+   "A. 2",
+   "B. 1",
+   "C. 0",
+   "D. 1"
+  ],
+  "answer": "B",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "向量"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-4",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 4,
+  "type": "选择",
+  "knowledge": [
+   "导数",
+   "函数与方程"
+  ],
+  "difficulty": "中",
+  "stem": "题目要求的一项.\n\n下列函数中，在区间(0,)上单调递增的是（）",
+  "options": [
+   "A. ( ) ln f x x",
+   "B. 1( ) 2x f x ",
+   "C. 1( ) f x x",
+   "D. |1|( ) 3 x f x"
+  ],
+  "answer": "C",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "导数",
+   "函数与方程"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-5",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 5,
+  "type": "选择",
+  "knowledge": [
+   "待标注"
+  ],
+  "difficulty": "中",
+  "stem": "题目要求的一项.\n\n5 1 2x x\n的展开式中x 的系数为（）．",
+  "options": [
+   "A. 80",
+   "B. 40",
+   "C. 40",
+   "D. 80"
+  ],
+  "answer": "D",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "待标注"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-6",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 6,
+  "type": "选择",
+  "knowledge": [
+   "圆锥曲线"
+  ],
+  "difficulty": "中",
+  "stem": "题目要求的一项.\n\n已知抛物线2: 8 C y x的焦点为F ，点M 在C 上．若M 到直线3 x 的距离为5，则||MF （）",
+  "options": [
+   "A. 7",
+   "B. 6",
+   "C. 5",
+   "D. 4"
+  ],
+  "answer": "D",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "圆锥曲线"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-7",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 7,
+  "type": "选择",
+  "knowledge": [
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "题目要求的一项.\n\n在ABC中，()(sin sin)(sin sin) a c A C b A B，则C（）",
+  "options": [
+   "A. π 6",
+   "B. π 3",
+   "C. 2π 3",
+   "D. 5π 6"
+  ],
+  "answer": "B",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "三角函数"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-8",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 8,
+  "type": "选择",
+  "knowledge": [
+   "待标注"
+  ],
+  "difficulty": "中",
+  "stem": "题目要求的一项.\n\n若0 xy ，则“0 x y”是“2 y x x y”的（）",
+  "options": [
+   "A. 充分不必要条件",
+   "B. 必要不充分条件",
+   "C. 充要条件",
+   "D. 既不充分也不必要条件"
+  ],
+  "answer": "C",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "待标注"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-9",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 9,
+  "type": "选择",
+  "knowledge": [
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "题目要求的一项.\n\n坡屋顶是我国传统建筑造型之一，蕴含着丰富的数学元素．安装灯带可以勾勒出建筑轮廓，展现造型之\n美．如图，某坡屋顶可视为一个五面体，其中两个面是全等的等腰梯形，两个面是全等的等腰三角形．若\n25m, 10m AB BC AD，且等腰梯形所在的平面、等腰三角形所在的平面与平面ABCD 的夹角的正\n切值均为14 5，则该五面体的所有棱长之和为（）",
+  "options": [
+   "A. 102m",
+   "B. 112m",
+   "C. 117m",
+   "D. 125m"
+  ],
+  "answer": "C",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "三角函数"
+  ],
+  "needsFigure": true
+ },
+ {
+  "id": "math-2023-bj-10",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 10,
+  "type": "选择",
+  "knowledge": [
+   "数列"
+  ],
+  "difficulty": "中",
+  "stem": "题目要求的一项.\n\n已知数列na满足\n3 1\n1 6 6(1,2,3,) 4 n n a a n，则（）",
+  "options": [
+   "A. 当1 3 a 时，na为递减数列，且存在常数0 M ≤，使得na M恒成立",
+   "B. 当1 5 a 时，na为递增数列，且存在常数6 M ，使得na M恒成立",
+   "C. 当1 7 a 时，na为递减数列，且存在常数6 M ，使得na M恒成立",
+   "D. 当1 9 a 时，na为递增数列，且存在常数0 M ，使得na M恒成立"
+  ],
+  "answer": "B",
+  "rubric": [],
+  "analysis": "二、填空题：本题共5 小题，每小题5 分，共25 分．",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "数列"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-11",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 11,
+  "type": "填空",
+  "knowledge": [
+   "函数与方程"
+  ],
+  "difficulty": "中",
+  "stem": "已知函数2( ) 4 log x f x x，则1 2 f \n____________．",
+  "options": [],
+  "answer": "1",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "函数与方程"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-12",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 12,
+  "type": "填空",
+  "knowledge": [
+   "圆锥曲线"
+  ],
+  "difficulty": "中",
+  "stem": "已知双曲线C 的焦点为( 2,0)和(2,0) ，离心率为2 ，则C 的方程为____________．",
+  "options": [],
+  "answer": "（原卷未提供答案，请对照官方评分标准）",
+  "rubric": [],
+  "analysis": "2 2\n1 2 2 x y",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "圆锥曲线"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-13",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 13,
+  "type": "填空",
+  "knowledge": [
+   "待标注"
+  ],
+  "difficulty": "中",
+  "stem": "已知命题: p 若,为第一象限角，且，则tan tan．能说明p 为假命题的一组,的值\n为__________，_________．",
+  "options": [],
+  "answer": "（原卷未提供答案，请对照官方评分标准）",
+  "rubric": [],
+  "analysis": "①.\n9π4\n②. π\n3",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "待标注"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-14",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 14,
+  "type": "填空",
+  "knowledge": [
+   "数列"
+  ],
+  "difficulty": "中",
+  "stem": "我国度量衡的发展有着悠久的历史，战国时期就已经出现了类似于砝码的、用来测量物体质量的“环\n权”．已知9 枚环权的质量（单位：铢）从小到大构成项数为9 的数列na，该数列的前3 项成等差数列，\n后7项成等比数列，且1 5 9 1, 12, 192 a a a，则7a ___________；数列na所有项的和为____________．",
+  "options": [],
+  "answer": "（原卷未提供答案，请对照官方评分标准）",
+  "rubric": [],
+  "analysis": "①. 48\n②. 384",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "数列"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-15",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 15,
+  "type": "填空",
+  "knowledge": [
+   "导数",
+   "函数与方程"
+  ],
+  "difficulty": "中",
+  "stem": "设0 a ，函数\n2 2\n2,,\n( ),,\n1,.\nx x a\nf x a x a x a\nx x a\n\n，给出下列四个结论：\n①( ) f x 在区间(1,) a 上单调递减；\n②当1 a 时，( ) f x 存在最大值；\n③设1 1 1 2 2 2,,, M x f x x a N x f x x a，则|| 1 MN ；\n④设3 3 3 4 4 4,,, P x f x x a Q x f x x a．若||PQ 存在最小值，则a 的取值范围是1 0, 2\n．\n其中所有正确结论的序号是____________．",
+  "options": [],
+  "answer": "②③",
+  "rubric": [],
+  "analysis": "三、解答题：本题共6 小题，共85 分．解答应写出文字说明、证明过程或演算步骤．",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "导数",
+   "函数与方程"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-16",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 16,
+  "type": "解答",
+  "knowledge": [
+   "立体几何"
+  ],
+  "difficulty": "中",
+  "stem": "如图，在三棱锥P ABC 中，PA 平面ABC ，1 3 PA AB BC PC，．\n（1）求证：BC 平面PAB；\n（2）求二面角A PC B的大小．",
+  "options": [],
+  "answer": "（1）证明见解析",
+  "rubric": [],
+  "analysis": "（2）π\n3",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "立体几何"
+  ],
+  "needsFigure": true
+ },
+ {
+  "id": "math-2023-bj-17",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 17,
+  "type": "解答",
+  "knowledge": [
+   "导数",
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "设函数π( ) sin cos cos sin 0,||2 f x x x\n．\n（1）若3\n(0) 2 f，求的值．\n（2）已知( ) f x 在区间π 2π, 3 3\n上单调递增，2π1 3 f \n，再从条件①、条件②、条件③这三个条件中选\n择一个作为已知，使函数( ) f x 存在，求,的值．\n条件①：π2 3 f \n；\n条件②：\nπ1 3 f \n；\n条件③：( ) f x 在区间ππ, 2 3\n上单调递减．\n注：如果选择的条件不符合要求，第（2）问得0 分；如果选择多个符合要求的条件分别解答，按第一个解\n答计分．",
+  "options": [],
+  "answer": "（1）π3.",
+  "rubric": [],
+  "analysis": "（2）条件①不能使函数( ) f x 存在；条件②或条件③可解得1，π6.",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "导数",
+   "三角函数"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-18",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 18,
+  "type": "解答",
+  "knowledge": [
+   "概率统计"
+  ],
+  "difficulty": "中",
+  "stem": "为研究某种农产品价格变化的规律，收集得到了该农产品连续40 天的价格变化数据，如下表所示．在\n描述价格变化时，用“+”表示“上涨”，即当天价格比前一天价格高；用“-”表示“下跌”，即当天价格比前一天\n价格低；用“0”表示“不变”，即当天价格与前一天价格相同．\n时段价格变化\n第1 天到第20 天-++0---++0+0--+-+0 0+\n第21 天到第40 天0++0---++0+0+---+0-+\n用频率估计概率．\n（1）试估计该农产品价格“上涨”的概率；\n（2）假设该农产品每天的价格变化是相互独立的．在未来的日子里任取4 天，试估计该农产品价格在这4\n天中2 天“上涨”、1 天“下跌”、1 天“不变”的概率；\n（3）假设该农产品每天的价格变化只受前一天价格变化的影响．判断第41 天该农产品价格“上涨”“下跌”\n和“不变”的概率估计值哪个最大．（结论不要求证明）",
+  "options": [],
+  "answer": "（1）0.4",
+  "rubric": [],
+  "analysis": "（2）0.168\n（3）不变",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": true,
+  "tags": [
+   "概率统计"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-19",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 19,
+  "type": "解答",
+  "knowledge": [
+   "圆锥曲线"
+  ],
+  "difficulty": "中",
+  "stem": "已知椭圆\n2 2\n2 2: 1(0) x y E a b a b的离心率为5 3，A、C 分别是E 的上、下顶点，B，D 分别是E 的\n左、右顶点，|| 4 AC ．\n（1）求E 的方程；\n（2）设P 为第一象限内E 上的动点，直线PD 与直线BC 交于点M ，直线PA 与直线2 y 交于点N ．求\n证：//MN CD ．",
+  "options": [],
+  "answer": "（1）",
+  "rubric": [],
+  "analysis": "2 2\n1 9 4 x y\n（2）证明见解析",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "圆锥曲线"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-20",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 20,
+  "type": "解答",
+  "knowledge": [
+   "导数",
+   "函数与方程"
+  ],
+  "difficulty": "中",
+  "stem": "设函数3( ) eax b f x x x，曲线( ) y f x在点(1,\n(1)) f处的切线方程为1 y x．\n（1）求,a b 的值；\n（2）设函数( )( ) g x f x，求( ) g x 的单调区间；\n（3）求( ) f x 的极值点个数．",
+  "options": [],
+  "answer": "（1）1, 1 a b",
+  "rubric": [],
+  "analysis": "（2）答案见解析\n（3）3 个",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "导数",
+   "函数与方程"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2023-bj-21",
+  "subject": "数学",
+  "year": 2023,
+  "paper": "北京卷",
+  "questionNo": 21,
+  "type": "解答",
+  "knowledge": [
+   "数列"
+  ],
+  "difficulty": "中",
+  "stem": "已知数列, n n a b的项数均为m(2) m ，且,{1,2,, }, n n a b m, n n a b的前n 项和分别为, n n A B ，\n并规定0 0 0 A B．对于0,1,2,, k m，定义max,{0,1,2,, }k i k r i B A i m∣，其中，max M\n表示数集M 中最大的数.\n（1）若1 2 3 1 2 3 2, 1, 3, 1, 3, 3 a a a b b b，求0 1 2 3, ,, r r r r 的值；\n（2）若1 1 a b，且1 1 2, 1,2,, 1, j j jr r r j m，求nr ；\n（3）证明：存在, , , 0,1,2,, p q s t m，满足,, p q s t使得t p s q A B A B．\n2023 年普通高等学校招生全国统一考试（北京卷）\n数学\n本试卷满分150 分.考试时间120 分钟.考生务必将答案答在答题卡上，在试卷上作答无效.考\n试结束后，将本试卷和答题卡一并交回.",
+  "options": [],
+  "answer": "（1）0 0 r ，1 1 r ，2 2 r ，3 3 r ",
+  "rubric": [],
+  "analysis": "（2）, nr n nN\n（3）证明见详解",
+  "source": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2023",
+  "verified": false,
+  "tags": [
+   "数列"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-1",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 1,
+  "type": "选择",
+  "knowledge": [
+   "集合"
+  ],
+  "difficulty": "中",
+  "stem": "已知集合M = {x | −3 < x < 1}, N = {x | −1 ⩽x < 4}, 则M ∪N =()",
+  "options": [
+   "A. {x | −1 ⩽x < 1}",
+   "B. {x | x > −3}",
+   "C. {x | −3 < x < 4}",
+   "D. {x | x < 4}"
+  ],
+  "answer": "A",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "集合"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-2",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 2,
+  "type": "选择",
+  "knowledge": [
+   "复数"
+  ],
+  "difficulty": "中",
+  "stem": "若复数z 满足z i = −1 −i, 则z =()",
+  "options": [
+   "A. −1 −i",
+   "B. −1 + i",
+   "C. 1 −i",
+   "D. 1 + i"
+  ],
+  "answer": "C",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "复数"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-3",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 3,
+  "type": "选择",
+  "knowledge": [
+   "待标注"
+  ],
+  "difficulty": "中",
+  "stem": "圆x2 + y2 −2x + 6y = 0 的圆心到直线x −y + 2 = 0 的距离为()",
+  "options": [
+   "A. √ 2",
+   "B. 2",
+   "C. 3",
+   "D. 3 √ 2"
+  ],
+  "answer": "C",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "待标注"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-4",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 4,
+  "type": "选择",
+  "knowledge": [
+   "待标注"
+  ],
+  "difficulty": "中",
+  "stem": "在(x −√x) 4的展开式中, x3 的系数为()",
+  "options": [
+   "A. 6",
+   "B. −6",
+   "C. 12",
+   "D. −12"
+  ],
+  "answer": "B",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "待标注"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-5",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 5,
+  "type": "选择",
+  "knowledge": [
+   "向量"
+  ],
+  "difficulty": "中",
+  "stem": "设a, b 是向量, 则“(a + b) · (a −b) = 0”是“a = −b 或a = b”的()",
+  "options": [
+   "A. 充分不必要条件",
+   "B. 必要不充分条件",
+   "C. 充要条件",
+   "D. 既不充分也不必要条件"
+  ],
+  "answer": "A",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "向量"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-6",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 6,
+  "type": "选择",
+  "knowledge": [
+   "三角函数",
+   "函数与方程"
+  ],
+  "difficulty": "中",
+  "stem": "设函数f (x) = sin ωx (ω > 0). 已知f (x1) = −1, f (x2) = 1, 且|x1 −x2|的最小值为π\n2 , 则ω =()",
+  "options": [
+   "A. 1",
+   "B. 2",
+   "C. 3",
+   "D. 4"
+  ],
+  "answer": "B",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "三角函数",
+   "函数与方程"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-7",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 7,
+  "type": "选择",
+  "knowledge": [
+   "待标注"
+  ],
+  "difficulty": "中",
+  "stem": "生物丰富度指数d = S −1 ln N是河流水质的一个评价指标, 其中S, N 分别\n表示河流中的生物种类数与生物个体总数. 生物丰富度指数d 越大, 水质越好. 如果某河流治理前后的生物种类数S 没有变化, 生物个体总数由N1\n变为N2, 生物丰富度指数由2.1 提高到3.15, 则()",
+  "options": [
+   "A. 3N2 = 2N1",
+   "B. 2N2 = 3N1",
+   "C. N 2 2 = N 3 1",
+   "D. N 3 2 = N 2 1"
+  ],
+  "answer": "C",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "待标注"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-8",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 8,
+  "type": "选择",
+  "knowledge": [
+   "立体几何"
+  ],
+  "difficulty": "中",
+  "stem": "如图, 在四棱锥P −ABCD 中, 底面ABCD 是边⻓为4 的正方形, PA = PB = 4, PC = PD = 2\n√\n2. 该棱锥的高为()\nB C\nD A\nP",
+  "options": [
+   "A. 1",
+   "B. 2",
+   "C. √ 2",
+   "D. √ 3"
+  ],
+  "answer": "D",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "立体几何"
+  ],
+  "needsFigure": true
+ },
+ {
+  "id": "math-2024-bj-9",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 9,
+  "type": "选择",
+  "knowledge": [
+   "函数与方程"
+  ],
+  "difficulty": "中",
+  "stem": "已知(x1, y1), (x2, y2) 是函数y = 2x 的图象上两个不同的点, 则()",
+  "options": [
+   "A. log2 y1 + y2 2< x1 + x2 2",
+   "B. log2 y1 + y2 2> x1 + x2 2",
+   "C. log2 y1 + y2 2< x1 + x2",
+   "D. log2 y1 + y2 2> x1 + x2"
+  ],
+  "answer": "A",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "函数与方程"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-10",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 10,
+  "type": "选择",
+  "knowledge": [
+   "待标注"
+  ],
+  "difficulty": "中",
+  "stem": "已知M = {(x, y) | y = x + t (x2 −x) , 1 ⩽x ⩽2, 0 ⩽t ⩽1} 是平面直⻆坐标系中的点集. 设d 是M 中两点间的距离的最大值, S 是M 表示的图形的面积, 则()",
+  "options": [
+   "A. d = 3, S < 1",
+   "B. d = 3, S > 1",
+   "C. d = √ 10, S < 1",
+   "D. d = √ 10, S > 1"
+  ],
+  "answer": "C",
+  "rubric": [],
+  "analysis": "第二部分（非选择题共110 分）\n二、填空题共5 小题，每小题5 分，共25 分.",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "待标注"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-11",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 11,
+  "type": "解答",
+  "knowledge": [
+   "圆锥曲线"
+  ],
+  "difficulty": "中",
+  "stem": "抛物线y2 = 16x 的焦点坐标为.",
+  "options": [],
+  "answer": "4,0",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": true,
+  "tags": [
+   "圆锥曲线"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-12",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 12,
+  "type": "解答",
+  "knowledge": [
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "在平面直⻆坐标系xOy 中, ⻆α 与⻆β 均以Ox 为始边, 它们的终边关于原点对称. 若α ∈\n[π\n6 , π3\n]\n, 则cos β 的最大值为.",
+  "options": [],
+  "answer": "1 2## 0.5",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "三角函数"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-13",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 13,
+  "type": "解答",
+  "knowledge": [
+   "圆锥曲线"
+  ],
+  "difficulty": "中",
+  "stem": "若直线y = k (x −3) 与双曲线x2\n4 −y2 = 1 只有一个公共点, 则k 的一个\n取值为.",
+  "options": [],
+  "answer": "1 2",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "圆锥曲线"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-14",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 14,
+  "type": "解答",
+  "knowledge": [
+   "数列"
+  ],
+  "difficulty": "中",
+  "stem": "汉代刘歆设计的“铜嘉量”是龠、合、升、斗、斛五量合一的标准量器, 其中升量器、斗量器、斛量器的形状均可视为圆柱. 若升、斗、斛量器的容积成公比为10 的等比数列, 底面直径依次为65 mm, 325 mm, 325 mm, 且斛量器的高为230 mm, 则斗量器的高为mm, 升量器的高为mm.(不计量器的厚度)",
+  "options": [],
+  "answer": "115 mm,23mm 2",
+  "rubric": [],
+  "analysis": "",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "数列"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-15",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 15,
+  "type": "解答",
+  "knowledge": [
+   "集合",
+   "数列"
+  ],
+  "difficulty": "中",
+  "stem": "设{an} 与{bn} 是两个不同的无穷数列, 且都不是常数列.记集合M = {k | ak = bk, k ∈N∗}, 给出下列四个结论:\n①若{an} 与{bn} 均为等差数列, 则M 中最多有1 个元素;\n②若{an} 与{bn} 均为等比数列, 则M 中最多有2 个元素;\n③若{an} 为等差数列, {bn} 为等比数列, 则M 中最多有3 个元素;\n④若{an} 为递增数列, {bn} 为递减数列, 则M 中最多有1 个元素.其中正确结论的序号是.",
+  "options": [],
+  "answer": "①③④",
+  "rubric": [],
+  "analysis": "三、解答题共6 小题，共85 分.解答应写出文字说明，演算步骤或证明过程.",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "集合",
+   "数列"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-16",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 16,
+  "type": "解答",
+  "knowledge": [
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "在△ABC 中, ∠A 为钝⻆, a = 7, sin 2B =\n√\n3 7 b cos B.\n(1) 求∠A;\n(2) 再从条件①、条件②、条件③这三个条件中选择一个作为已知, 使得△ABC 存在, 求△ABC 的面积.\n条件①: b = 7; 条件②: cos B = 13\n14; 条件③: c sin A = 5√\n3\n2 .\n注: 如果选择的条件不符合要求, 第(2) 问得0 分; 如果选择多个符合要求的条件分别解答, 按第一个解答计分.",
+  "options": [],
+  "answer": "（1）2π3 A ；",
+  "rubric": [],
+  "analysis": "（2）选择①无解；选择②和③△ABC 面积均为15 3\n4.",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "三角函数"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-17",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 17,
+  "type": "解答",
+  "knowledge": [
+   "立体几何",
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "如图, 在四棱锥P −ABCD 中, BC AD, AB = BC = 1, AD = 3. 点E在AD 上, 且PE ⊥AD, PE = DE = 2.\n(1) 若F 为线段PE 的中点, 求证: BF平面PCD;\n(2) 若AB ⊥平面PAD, 求平面PAB 与平面PCD 夹⻆的余弦值.\nB C\nD A\nP\nE\nF",
+  "options": [],
+  "answer": "（1）证明见解析",
+  "rubric": [],
+  "analysis": "（2）30 30",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "立体几何",
+   "三角函数"
+  ],
+  "needsFigure": true
+ },
+ {
+  "id": "math-2024-bj-18",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 18,
+  "type": "解答",
+  "knowledge": [
+   "概率统计"
+  ],
+  "difficulty": "中",
+  "stem": "某保险公司为了解该公司某种保险产品的索赔情况, 从合同保险期限届满的保单中随机抽取1000 份, 记录并整理这些保单的索赔情况, 获得数据如下表:\n索赔次数0 1 2 3 4保单份数800 100 60 30 10\n假设: 一份保单的保费为0.4 万元; 前三次索赔时, 保险公司每次赔偿0.8万元; 第四次索赔时, 保险公司赔偿0.6 万元.假设不同保单的索赔次数相互独立. 用频率估计概率.\n(1) 估计一份保单索赔次数不少于2 的概率;\n(2) 一份保单的毛利润定义为这份保单的保费与赔偿总金额之差.\n①记X 为一份保单的毛利润, 估计X 的数学期望EX;\n②如果无索赔的保单的保费减少4%, 有索赔的保单的保费增加20%,试比较这种情况下一份保单毛利润的数学期望估计值与①中EX 估计值的大小. (结论不要求证明)\n1197",
+  "options": [],
+  "answer": "（1）1",
+  "rubric": [],
+  "analysis": "10\n（2）(i)0.122 万元(ii)0.1252 万元",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "概率统计"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-19",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 19,
+  "type": "解答",
+  "knowledge": [
+   "圆锥曲线"
+  ],
+  "difficulty": "中",
+  "stem": "已知椭圆E: x2\na2 + y2\nb2 = 1 (a > b > 0), 以椭圆E 的焦点和短轴端点为顶\n点的四边形是边⻓为2 的正方形. 过点(0, t) (t >\n√\n2) 且斜率存在的直线与椭圆E 交于不同的两点A, B, 过点A 和C (0, 1) 的直线AC 与椭圆E的另一个交点为D.\n(1) 求椭圆E 的方程及离心率;\n(2) 若直线BD 的斜率为0, 求t 的值.",
+  "options": [],
+  "answer": "（1）",
+  "rubric": [],
+  "analysis": "2 2 2 1, 4 2 2 x y e\n（2）2 t ",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "圆锥曲线"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-20",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 20,
+  "type": "解答",
+  "knowledge": [
+   "导数",
+   "函数与方程"
+  ],
+  "difficulty": "中",
+  "stem": "设函数f (x) = x + k ln (1 + x) (k̸ = 0), 直线l 是曲线y = f (x) 在点(t, f (t)) (t > 0) 处的切线.\n(1) 当k = −1 时, 求f (x) 的单调区间;\n(2) 求证: l 不经过点(0, 0);\n(3) 当k = 1 时, 设点A (t, f (t)) (t > 0), C (0, f (t)), O (0, 0) , B 为l 与y轴的交点, S△ACO 与S△ABO 分别表示△ACO 与△ABO 的面积. 是否存在点A 使得2S△ACO = 15S△ABO 成立? 若存在, 这样的点A 有几个?(参考数据: 1.09 < ln 3 < 1.10, 1.60 < ln 5 < 1.61, 1.94 < ln 7 < 1.95)",
+  "options": [],
+  "answer": "（1）单调递减区间为( 1,0)，单调递增区间为(0,).",
+  "rubric": [],
+  "analysis": "（2）证明见解析\n（3）2",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "导数",
+   "函数与方程"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2024-bj-21",
+  "subject": "数学",
+  "year": 2024,
+  "paper": "北京卷",
+  "questionNo": 21,
+  "type": "解答",
+  "knowledge": [
+   "集合",
+   "数列"
+  ],
+  "difficulty": "中",
+  "stem": "已知集合M = {(i, j, k, w) | i ∈{1, 2}, j ∈{3, 4}, k ∈{5, 6}, w ∈{7, 8}, 且i + j + k + w 为偶数}. 给定数列A: a1, a2, · · · , a8 和序列Ω: T1, T2, · · · , Ts, 其中Tt = (it, jt, kt, wt) ∈M (t = 1, 2, · · · , s), 对数列A进行如下变换: 将A 的第i1, j1, k1, w1 项均加1, 其余项不变, 得到的数列记作T1 (A); 将T1 (A) 的第i2, j2, k2, w2 项均加1, 其余项不变, 得到的数列记作T2T1 (A); · · · ; 以此类推, 得到数列Tx · · · T2T1 (A), 简记为Ω(A).\n(1) 给定数列A: 1, 3, 2, 4, 6, 3, 1, 9 和序列Ω: (1, 3, 5, 7), (2, 4, 6, 8),(1, 3, 5, 7), 写出Ω(A);\n(2) 是否存在序列Ω, 使得Ω(A) 为a1 + 2, a2 + 6, a3 + 4, a4 + 2, a5 + 8, a6 + 2, a7 + 4, a8 + 4? 若存在, 写出一个Ω, 若不存在, 说明理由;\n(3) 若数列A 的各项均为正整数, 且a1 + a3 + a5 + a7 为偶数, 求证: “存在序列Ω, 使得Ω(A) 的各项都相等”的充要条件为“a1 + a2 = a3 + a4 =a5 + a6 = a7 + a8”.\n1198",
+  "options": [],
+  "answer": "（1）:3,4,4,5,8,4,3,10 A",
+  "rubric": [],
+  "analysis": "（2）不存在符合条件的，理由略\n（3）略",
+  "source": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2024",
+  "verified": false,
+  "tags": [
+   "集合",
+   "数列"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-1",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 1,
+  "type": "选择",
+  "knowledge": [
+   "集合"
+  ],
+  "difficulty": "中",
+  "stem": "求的一项．\n\n集合{2 1 5},{1,2,3}M x x N=−=∣，则M N =\n（ ）",
+  "options": [
+   "A. {1,2,3}",
+   "B. {2,3}",
+   "C. {3}",
+   "D. "
+  ],
+  "answer": "D",
+  "rubric": [],
+  "analysis": "【分析】先求出集合M ，再根据集合的交集运算即可解出.\n【详解】因为|1 5| 2 3 M x x x x=−=，所以M N= ，\n故选：D.",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "集合"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-2",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 2,
+  "type": "选择",
+  "knowledge": [
+   "复数"
+  ],
+  "difficulty": "中",
+  "stem": "求的一项．\n\n已知复数z 满足i 2 2i z+=，则||z = （ ）",
+  "options": [
+   "A. 2",
+   "B. 2 2",
+   "C. 4",
+   "D. 8"
+  ],
+  "answer": "B",
+  "rubric": [],
+  "analysis": "【分析】先求出复数z ，再根据复数模的公式即可求出．\n【详解】由i 2 2i z+=可得，2 2i 2 2i i z−+==+，所以2 2 2 2 2 2 z =+=，\n故选：B.",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "复数"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-3",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 3,
+  "type": "选择",
+  "knowledge": [
+   "圆锥曲线"
+  ],
+  "difficulty": "中",
+  "stem": "求的一项．\n\n双曲线2 2 4 4 x y−=的离心率为（ ）",
+  "options": [
+   "A. 3 2",
+   "B. 5 2",
+   "C. 5 4",
+   "D. 5"
+  ],
+  "answer": "B",
+  "rubric": [],
+  "analysis": "【分析】先将双曲线方程化成标准方程，求出, , a b c ，即可求出离心率．\n【详解】由2 2 4 4 x y−=得，\n2 2 1 4 x y−=，所以2 2 2 2 2 4, 1, 5 a b c a b===+=，\n即2, 5 a c==，所以5 2 c e a==，\n故选：B．",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "圆锥曲线"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-4",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 4,
+  "type": "选择",
+  "knowledge": [
+   "函数与方程"
+  ],
+  "difficulty": "中",
+  "stem": "求的一项．\n\n为得到函数9x y =的图象，只需把函数3x y =的图象上的所有点（ ）",
+  "options": [
+   "A. 横坐标变成原来的1 2 倍，纵坐标不变",
+   "B. 横坐标变成原来的2 倍，纵坐标不变",
+   "C. 纵坐标变成原来的1 3倍，横坐标不变",
+   "D. 纵坐标变成原来的3 倍，横坐标不变"
+  ],
+  "answer": "A",
+  "rubric": [],
+  "analysis": "【分析】由2 9 3 x x y ==，根据平移法则即可解出．\n【详解】因为2 9 3 x x y ==，所以将函数3x y =的图象上所有点的横坐标变成原来的1\n2 倍，纵坐标不变，\n即可得到函数9x y =的图象，\n故选：A.",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "函数与方程"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-5",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 5,
+  "type": "选择",
+  "knowledge": [
+   "数列"
+  ],
+  "difficulty": "中",
+  "stem": "求的一项．\n\n已知na是公差不为0 的等差数列，1 2 a = −，若3 4 6,, a a a 成等比数列，则10 a= （ ）",
+  "options": [
+   "A. 20−",
+   "B. 18−",
+   "C. 16",
+   "D. 18"
+  ],
+  "answer": "C",
+  "rubric": [],
+  "analysis": "【分析】由等比中项的性质结合等差数列的基本量运算即可求解.\n【详解】设等差数列na的公差为(), 0 d d ，\n因为3 4 6,, a a a 成等比数列，且1 2 a = −，\n所以\n2 4 3 6 a a a=，即()()() 2 2 3 2 2 2 5 d d d−+= −+−+，解得2=d或0 d =（舍去），\n所以10 1 9 2 9 2 16 a a d=+= −+ =.\n故选：C.",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "数列"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-6",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 6,
+  "type": "选择",
+  "knowledge": [
+   "不等式"
+  ],
+  "difficulty": "中",
+  "stem": "求的一项．\n\n已知0, 0 a b，则（ ）",
+  "options": [
+   "A. 2 2 2 a b ab+",
+   "B. 1 1 1 a b ab+",
+   "C. a b ab+",
+   "D. 1 1 2 a b ab+"
+  ],
+  "answer": "C",
+  "rubric": [],
+  "analysis": "【分析】由基本不等式结合特例即可判断.\n【详解】对于A,当a b=时，2 2 2 a b ab+=，故A 错误；\n对于BD，取1 1, 2 4 a b==，此时\n1 1 1 1 2 4 6 8 1 1 2 4 a b ab+=+===，\n1 1 2 2 2 4 6 4 2 1 1 2 4 a b ab+=+===，故BD 错误；\n对于C，由基本不等式可得2 a b ab ab+，故C 正确.\n故选：C.",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "不等式"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-7",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 7,
+  "type": "选择",
+  "knowledge": [
+   "函数与方程"
+  ],
+  "difficulty": "中",
+  "stem": "求的一项．\n\n已知函数( ) f x 的定义域为D，则“函数( ) f x 的值域为R 是“对任意R M ，存在0x D，使得\n() 0 f x M的（ ）",
+  "options": [
+   "A. 充分不必要条件",
+   "B. 必要不充分条件",
+   "C. 充分必要条件",
+   "D. 既不充分也不必要条件"
+  ],
+  "answer": "A",
+  "rubric": [],
+  "analysis": "【分析】由函数值域的概念结合特例，再根据充分条件、必要条件的概念即可求解.\n【详解】若函数( ) f x 的值域为R ，则对任意R M ，一定存在1x D，使得() 1 1 f x M=+ ，\n取0 1 x x=，则() 0 1 f x M M=+ ，充分性成立；\n取( ) 2x f x =，R D =，则对任意R M ，一定存在1x D，使得() 1 1 f x M=+ ，\n取0 1 x x=，则() 0 1 f x M M=+ ，但此时函数( ) f x 的值域为() 0, +，必要性不成立；\n所以“函数( ) f x 的值域为R 是“对任意R M ，存在0x D，使得() 0 f x M的充分不必要条件.\n故选：A.",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "函数与方程"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-8",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 8,
+  "type": "选择",
+  "knowledge": [
+   "三角函数",
+   "不等式"
+  ],
+  "difficulty": "中",
+  "stem": "求的一项．\n\n设函数( ) sin() cos()(0) f x x x=+，若(π)( ) f x f x+=恒成立，且( ) f x 在π0, 4\n上存在零点，\n则的最小值为（ ）",
+  "options": [
+   "A. 8",
+   "B. 6",
+   "C. 4",
+   "D. 3"
+  ],
+  "answer": "C",
+  "rubric": [],
+  "analysis": "【分析】由辅助角公式化简函数解析式，再由正弦函数的最小正周期与零点即可求解.\n【详解】函数π( ) sin() cos() 2 sin()(0) 4 f x x x x=+=+，\n设函数( ) f x 的最小正周期为T，由(π)( ) f x f x+=可得()π, N kT k=，\n所以() 2ππ , N T k k\n==，即() 2 , N k k=；\n又函数( ) f x 在π0, 4\n上存在零点，且当π0, 4 x\n时，ππ π4 4 4π, 4 x+\n+，\n所以π\n4 4ππ+，即3；\n综上，的最小值为4.\n故选：C.",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "三角函数",
+   "不等式"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-9",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 9,
+  "type": "选择",
+  "knowledge": [
+   "函数与方程"
+  ],
+  "difficulty": "中",
+  "stem": "求的一项．\n\n在一定条件下，某人工智能大语言模型训练N 个单位的数据量所需要时间2 log T k N=（单位：小时），\n其中k 为常数．在此条件下，已知训练数据量N 从6 10 个单位增加到9\n1.024 10个单位时，训练时间增加\n20 小时；当训练数据量N 从9\n1.024 10个单位增加到9\n4.096 10个单位时，训练时间增加（单位：小时）\n（ ）",
+  "options": [
+   "A. 2",
+   "B. 4",
+   "C. 20",
+   "D. 40"
+  ],
+  "answer": "B",
+  "rubric": [],
+  "analysis": "【分析】由题给条件列出不同训练数据量时所需的时间，结合对数的运算性质即可求解.\n【详解】设当N 取6 10 个单位、9\n1.024 10个单位、9\n4.096 10个单位时所需时间分别为1 2 3,, T T T ,\n由题意，\n6 1 2 2 10 6 10 log log k T k==，\n()()() 9 10 6 2 2 2 2 log\n1.024 10 lo 0 g 2 10 1 og 1 0 6l T k k k==+=，\n()()() 9 12 6 3 2 2 2 log\n4.096 10 lo 0 g 2 10 1 og 1 2 6l T k k k==+=，\n因为() 2 1 2 2 10 6 10 10 20 10 6log log T k T k k==+=−−，所以2 k =，\n所以()() 3 2 2 2 12 6log 10 6log 0 4 1 0 2 1 T T k k k−=+−+==，\n所以当训练数据量N 从9\n1.024 10个单位增加到9\n4.096 10个单位时，训练时间增加4 小时.\n故选：B.",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "函数与方程"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-10",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 10,
+  "type": "选择",
+  "knowledge": [
+   "向量"
+  ],
+  "difficulty": "中",
+  "stem": "求的一项．\n\n已知平面直角坐标系xOy 中，|| ||2 OA OB==\n，|| 2 AB =\n，设(3,4) C，则| 2|CA AB+\n的取值范围\n是（ ）",
+  "options": [
+   "A. [6,14]",
+   "B. [6,12]",
+   "C. [8,14]",
+   "D. [8,12]"
+  ],
+  "answer": "D",
+  "rubric": [],
+  "analysis": "【分析】先根据AB OB OA=−\n，求出, OA OB\n，进而可以用向量, OA OB\n表示出2CA AB+\n，即可解出．\n【详解】因为|| ||2 OA OB==，|| 2 AB =\n，\n由AB OB OA=−\n平方可得，0 OA OB=\n，所以π, 2 OA OB=\n．\n() 2 2 2 CA AB OA OC O O B OA OA OB C+=−++−=−\n，\n2 2 3 4 5 OC =+=\n，\n所以，()\n2 2 2 2 2 4 4 CA AB OA OB OC OA OB OC+=++−+\n()() 2 2 4 25 4 4 104 OA OB OC OA OB OC=−+=++ −+\n，\n又() 5 2 2 10 OA OB OC OA OB OC++= +=\n，即() 10 10 OA OB OC−+\n，\n所以\n2 2 64,144 CA AB+\n，即2 8,12 CA AB+\n，\n故选：D.\n第二部分（非选择题 共110 分）\n二、填空题共5 小题，每小题5 分，共25 分.",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "向量"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-11",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 11,
+  "type": "填空",
+  "knowledge": [
+   "圆锥曲线"
+  ],
+  "difficulty": "中",
+  "stem": "抛物线2 2(0) y px p=的顶点到焦点的距离为3，则p = ________．",
+  "options": [],
+  "answer": "6",
+  "rubric": [],
+  "analysis": "【分析】根据抛物线的几何性质可求p 的值.\n【详解】因为抛物线的顶点到焦距的距离为\n2 p ，故3 2 p\n，故6 p\n，\n故答案为：6 .",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "圆锥曲线"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-12",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 12,
+  "type": "填空",
+  "knowledge": [
+   "待标注"
+  ],
+  "difficulty": "中",
+  "stem": "已知4 2 3 4 0 1 2 3 4(1 2 ) 2 4 8 16 x a a x a x a x a x−=−+−+，则0a = ________；1 2 3 4 a a a a+++= ________．",
+  "options": [],
+  "answer": "①. 1 ②. 15",
+  "rubric": [],
+  "analysis": "【分析】利用赋值法可求0a ，利用换元法结合赋值法可求1 2 3 4 a a a a+++的值.\n【详解】令0 x =，则0 1 a = ，\n又()\n4 2 3 4 0 1 2 3 4 1 2 2 4 8 16 x a a x a x a x a x−=−+−+，\n故()()()()() 4 2 3 4 0 1 2 3 4 1 2 2 2 2 2x a a x a x a x a x−=−+−+−++−，\n令2 t x= −，则()\n4 2 3 4 0 1 2 3 4 1 t a a t a a t a t t++=+++，\n令1 t = ，则\n4 0 1 2 3 4 2 a a a a a++++=，故1 2 3 4 15 a a a a+++=\n故答案为：1,15.",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "待标注"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-13",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 13,
+  "type": "填空",
+  "knowledge": [
+   "三角函数",
+   "函数与方程"
+  ],
+  "difficulty": "中",
+  "stem": "已知,[0,2π]，且sin() sin()+=−，cos() cos()+−，写出满足条件的一组\n=________，= _________．",
+  "options": [],
+  "answer": "①. π2（答案不唯一） ②. π",
+  "rubric": [],
+  "analysis": "6（答案不唯一）\n【分析】根据角的三角函数的关系可得角的等量关系，从而可得满足条件的一组解.\n【详解】因为()() sin sin+=−，()() cos cos+−，\n所以,+−的终边关于y 轴，且不与y 轴重合，\n故π2 π, Z k k++−=+且ππ, Z 2 l l++，\n即ππ, Z 2 k k=+，\n故取ππ, 2 6==可满足题设要求；\n故答案为：π\n2，π\n6（答案不唯一）",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "三角函数",
+   "函数与方程"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-14",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 14,
+  "type": "填空",
+  "knowledge": [
+   "立体几何",
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "某科技兴趣小组通过3D 打印机的一个零件可以抽象为如图所示的多面体，其中ABCDEF 是一个平行多\n边形，平面ARF ⊥平面ABC，平面TCD ⊥平面ABC，AB BC AB RS EF CD⊥，∥∥∥，\nAF ST BC ED∥∥∥，若5 8, 4, 2 AB BC AF CD AR RF TC TD========，则该多面体的体积\n为________．",
+  "options": [],
+  "answer": "60",
+  "rubric": [],
+  "analysis": "【分析】如图，将一半的几何体分割成直三棱柱ARF BHT−和四棱锥B HTSE−后结合体积公式可求几\n何体的体积.\n【详解】先证明一个结论：如果平面⊥平面，平面⊥平面，平面l=\n，则l⊥.\n证明：设a=，b=\n， 在平面取一点O ，, O a O b，\n在平面内过O 作直线m ，使得m a⊥，作直线n ，使得n b⊥，\n因为平面⊥平面，m，故m⊥，而l，故m l⊥，\n同理n l⊥，而,, m n O m n=\n，故l⊥.\n下面回归问题.\n连接BE ，因为AB BC⊥且// BC AF，故AF AB⊥，同理BC CD⊥，EF ED⊥，\n而8, 4 AB BC AF CD====，故直角梯形ABEF 与直角梯形CBED 全等，\n故45 BEF BED= =，\n在直角梯形ABEF 中，过B 作BT EF⊥，垂足为T ，\n则四边形ABTF 为矩形，且BTE\n为以BTE为直角的等腰直角三角形，\n故12 EF FT TE AB BT AB AF=+=+=+=，\n平面RAF ⊥平面ABEF ，平面RAF\n平面ABEF AF=，AF AB⊥,\nAB 平面ABEF ，故AB ⊥平面RAF ，\n取AF 的中点为M ，BE 的中点为U ，CD 的中点为V ，连接,,, RM MU SU UV ，\n则//MU RS ，同理可证RM ⊥平面ABEF ，而RM 平面RMUS ，\n故平面RMUS ⊥平面ABEF ，同理平面VUS ⊥平面ABEF ，\n而平面RMUS\n平面VUS SU=，故SU ⊥平面ABEF ，\n故//RM SU ，故四边形RMUS 为平行四边形，故() 1 8 12 10 2 MU RS==+=.\n在平面ABHR 中过B 作//BH AR ，交RH 于H ，连接HT .\n则四边形ABHR 为平行四边形，且//,=RH AB RH AB ，故//,=RH FT RH FT ，\n故四边形RFTH 为平行四边形，\n而,,,, BH AB BT AB BT BH B BT BH⊥⊥=\n平面BHT ，\n故AB ⊥平面BHT ，故平面//ARF平面BHT ，\n而,, AR BH RF HT AF BT===，故ARF BHT△△，\n故几何体ARF BHT−为直棱柱，\n而\n2 1 5 4 4 3 2 2 ARF S=−=\n，故8 3 24 ARF BHT V−= =,\n因为//AB EF ，故⊥EF平面ARF ，\n而EF 平面RSEF ，故平面ARF ⊥平面RSEF ，\n在平面ARF 中过A 作AG RF⊥，垂足为G ，同理可证AG ⊥平面RSEF ，\n而1 3 2 AG RF=，故12 5 AG =，故() 1 12 1 5 2 4 6 3 5 2 2 B HTES V −=+=，\n由对…（后略，见原卷）",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "立体几何",
+   "三角函数"
+  ],
+  "needsFigure": true
+ },
+ {
+  "id": "math-2025-bj-15",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 15,
+  "type": "填空",
+  "knowledge": [
+   "导数",
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "关于定义域为R 的函数( ) f x ，以下说法正确的有________．\n①存在在R 上单调递增的函数( ) f x 使得( )\n(2 ) f x f x x+= −恒成立；\n②存在在R 上单调递减的函数( ) f x 使得( )\n(2 ) f x f x x+= −恒成立；\n③使得( )() cos f x f x x+−=恒成立的函数( ) f x 存在且有无穷多个；\n④使得( )() cos f x f x x−−=恒成立的函数( ) f x 存在且有无穷多个．",
+  "options": [],
+  "answer": "②③",
+  "rubric": [],
+  "analysis": "【分析】利用反证法可判断①④的正误，构造函数并验证后可判断②③的正误.\n【详解】对于①，若存在R 上的增函数( ) f x ，满足( )() 2 f x f x x+= −，\n则( )() 0 2 0 0 f f+= −即( ) 0 0 f=，\n故0 x 时，()()( ) 4 2 0 f x f x f x，故\n(4 )\n(2 )( )\n(2 ) f x f x f x f x++，\n故2x x−−即0 x ，矛盾，故①错误；\n对于②，取( ) 1 3 f x x= −，该函数为R 上的减函数且( )() 2 f x f x x+= −，\n故该函数符合，故②正确；\n对于③，取( ) 1 cos, R 2 f x x mx m=+，\n此时( )() cos f x f x x+−=，由R m可得( ) f x 有无穷多个，\n故③正确；\n对于④，若存在( ) f x ，使得( )() cos f x f x x−−=，\n令0 x =，则0 cos0=，但cos0 1=，矛盾，\n故满足( )() cos f x f x x−−=的函数不存在，故④错误.\n故答案为：②③\n三、解答题共6 小题，共85 分.解答应写出文字说明，演算步骤或证明过程.",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "导数",
+   "三角函数"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-16",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 16,
+  "type": "解答",
+  "knowledge": [
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "在ABC\n中，1 cos, sin 4 2 3 A a C= −=．\n（1）求c；\n（2）在以下三个条件中选择一个作为已知，使得ABC\n存在，求BC 的高．\n①6 a =；②10 2 sin 3 b C =；③ABC\n面积为10 2 ．",
+  "options": [],
+  "answer": "（1）6 （2）答案见解析",
+  "rubric": [],
+  "analysis": "【分析】（1）由平方关系、正弦定理即可求解；\n（2）若选①，可得, A C 都是钝角，矛盾；若选②，由正弦定理、平方关系求得，sin,cos B B ，进一步由\nsin AD c B=求得高，并说明此时三角形ABC 存在即可；若选③，首先根据三角形面积公式求得b ，再\n根据余弦定理可求得a ，由此可说明三角形ABC 存在，且可由等面积法求解AD .\n【小问1 详解】\n因为() 1 cos, 0,π3 A A= −，所以2 2 2 sin 1 cos 3=−=A A，\n由正弦定理有2 2 sin sin 4 2 3 a C c A c===，解得6 c =；\n【小问2 详解】\n如图所示，若ABC\n存在，则设其BC 边上的高为AD ，\n若选①，6 a =，因为6 c =，所以C A=，因为1 cos 0 3 A = −，这表明此时三角形ABC 有两个钝角，\n而这是不可能的，所以此时三角形ABC 不存在，故BC 边上的高也不存在；\n若选②，10 2 sin 3 b C =，由正弦定理有10 2 sin sin 6sin 3 b C c B B===，解得5 2 sin 9 B =，\n此时50 31 cos 1 81 9 B =−=，5 2 10 2 sin 6 9 3 AD c B== =，\n而cos sin,sin cos DAB B DAB B==，1 cos 3 A = −，2 2 sin 3 A =，\n所以() cos cos CAD CAB BAD=−，2 sin 1 cos CAD CAD=−可以唯一确定，\n所以此时, CA CD 也可以唯一确定，\n这表明此时三角形ABC 是存在的，且BC 边上的高10 2 3 AD =；\n若选③，ABC\n的面积是10 2 ，则1 1 2 2 sin 6 10 2 2 2 3 ABC S bc A b===\n，\n解得5 b =，由余弦定理可得2 2 1 2 cos 25 36 2 5 6 9 3 a b c bc A=+−=+−−=\n可以唯一确定，\n进一步由余弦定理可得cos,cos B C 也可以唯一确定，即, B C 可以唯一确定，\n这表明此时三角形ABC 是存在的，且BC 边上的高满足：1 9 10 2 2 2 ABC S a AD AD===\n，即\n20 2 9 AD =.",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "三角函数"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-17",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 17,
+  "type": "解答",
+  "knowledge": [
+   "立体几何",
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "四棱锥P ABCD−中，ACD\n与ABC\n为等腰直角三角形，90 90 ADC BAC==，，E 为BC\n的中点．\n（1）F 为PD 的中点，G 为PE 的中点，证明：/ /FG面PAB；\n（2）若PA ⊥面ABCD，PA AC=，求AB 与面PCD 所成角的正弦值．",
+  "options": [],
+  "answer": "（1）证明过程见解析",
+  "rubric": [],
+  "analysis": "（2）3 3\n【分析】（1）取PA 的中点N，PB 的中点M，连接FN、MN，只需证明FG MN∥即可；\n（2）建立适当的空间直角坐标系，求出直线AB 的方向向量与面PCD 的法向量，根据向量夹角公式即可\n求解.\n【小问1 详解】\n取PA 的中点N，PB 的中点M，连接FN、MN，\nACD\n与ABC\n为等腰直角三角形90 90 ADC BAC==，\n不妨设2 2 2 AD CD AC AB−===，\n4 BC=，\nE、F 分别为BC、PD 的中点，1 1, 2 2 FN AD BE===，\n1 GM= ，\n45 , 45 DAC ACB==\nAD BC∥，\nFN GM∥，\n∴四边形FGMN 为平行四边形，\nFG MN∥，\nFG \n面PAB，MN 面PAB，FG∥面PAB；\n【小问2 详解】\nPA ⊥\n面ABCD，以A 为原点，AC、AB、AP 所在直线分别为x、y、z 轴建立如图所示的空间直角坐标\n系，\n设2 AD CD==，则(0,0,0),(0,2 2,0),(2 2,0,0)( 2, 2,0),(0,0,2 2) A B C D P−\n(0,2 2,0),( 2, 2,0),( 2 2,0,2 2) AB DC CP=== −\n设面PCD 的一个法向量为( , , ) n x y z=\n0 2 2 0, 0 2 2 2 2 0\nDC n x y\nCP n x z\n=+==−+=\n取1, 1, 1,(1, 1,1) x y z n= = −= =−\n设AB 与面PCD 成的角为\n则2 2 2\n| 0 1 2 2\n( 1) 0 1|2 2 3 sin| cos,|3||2 2 3 2 2 1\n( 1) 1\nAB n AB n\nAB n+−+ =====+ −+\n∣\n即AB 与平面PCD 成角的正弦值为3 3.",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "立体几何",
+   "三角函数"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-18",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 18,
+  "type": "解答",
+  "knowledge": [
+   "概率统计"
+  ],
+  "difficulty": "中",
+  "stem": "有一道选择题考查了一个知识点，甲、乙两校各随机抽取100 人，甲校有80 人答对，乙校有75 人答对，\n用频率估计概率．\n（1）从甲校随机抽取1 人，求这个人做对该题目的概率．\n（2）从甲、乙两校各随机抽取1 人，设X 为做对的人数，求恰有1 人做对的概率以及X 的数学期望．\n（3）若甲校同学掌握这个知识点则有100% 的概率做对该题目，乙校同学掌握这个知识点则有85% 的概\n率做对该题目，未掌握该知识点的同学都是从四个选项里面随机选择一个，设甲校学生掌握该知识点的概\n率为1p ，乙校学生掌握该知识点的概率为2 p ，试比较1p 与2 p 的大小（结论不要求证明）",
+  "options": [],
+  "answer": "（1）4 5",
+  "rubric": [],
+  "analysis": "（2）0.35，()\n1.55 E X =\n（3）1 2 p p\n【分析】（1）用频率估计概率后可得从甲校随机抽取1 人做对该题目的概率；\n（2）利用独立事件可求恰有1 人做对的概率及X 的分布列，从而可求其期望；\n（3）根据题设可得关于1 2, p p 的方程，求出其解后可得它们的大小关系.\n【小问1 详解】\n用频率估计概率，从甲校随机抽取1 人，做对题目的概率为80 4 100 5=.\n【小问2 详解】\n设A 为“从甲校抽取1 人做对”，则( )",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": true,
+  "tags": [
+   "概率统计"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-19",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 19,
+  "type": "解答",
+  "knowledge": [
+   "圆锥曲线",
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "已知\n2 2\n2 2: 1 x y E a b+=的离心率为2 2，椭圆上的点到两焦点距离之和为4，\n（1）求椭圆方程；\n（2）设O 为原点，()() 0 0 0, 0 M x y x 为椭圆上一点，直线0 0 2 4 0 x x y y+−=与直线2 y =，2 y = −交\n于A，B．OAM△与OBM\n的面积为1 2, S S ，比较\n1\n2\nS S 与||||OA OB 的大小．",
+  "options": [],
+  "answer": "（1）",
+  "rubric": [],
+  "analysis": "2 2\n1 4 2 x y+=\n（2）\n1\n2\nOA S S OB=\n【分析】（1）根据椭圆定义以及离心率可求出,a c ，再根据, , a b c 的关系求出b ，即可得到椭圆方程；\n（2）法一：联立直线方程求出点, A B 坐标，即可求出\nOA OB ，再根据\n1\n2\nAM S S BM=，即可得出它们的大小\n关系.\n法二：利用直线的到角公式或者倾斜角之间的关系得到AOM BOM= ，再根据三角形的面积公式即\n可解出.\n【小问1 详解】\n由椭圆可知，2 4 a =，所以2 a =，又2 2 c e a==，所以2 c =，2 2 2 2 b a c=−=，\n故椭圆方程为\n2 2\n1 4 2 x y+=；\n【小问2 详解】\n联立\n0 0\n2 2\n2 4 0\n1 4 2\nx x y y\nx y\n+−=+=\n，消去x 得，\n2\n2 0\n0\n4 2 2 4 y y y x−+=\n，\n整理得，() 2 2 2 2 0 0 0 0 2 4 16 16 4 0 x y y y y x+−+−=\n①，\n又\n2 2 0 0 1 4 2 x y+= ，所以\n2 2 0 0 2 4 8 x y+=，\n2 2 0 0 16 4 8 x y−=，\n故①式可化简为\n2 2 0 0 8 16 8 0 y y y y−+=，即()\n2 0 0 y y−=，所以0 y y=，\n所以直线0 0 2 4 0 x x y y+−=与椭圆相切，M 为切点.\n设()() 1 1 2 2,,, A x y B x y，易知，当1 2 x x=时，由对称性可知，\n1\n2\nOA S S OB=．\n故设2 0 1 x x x，易知\n1 0 1 0 1\n2 2 0 0 2\nAM x x x x S S BM x x x x−−===−−，\n联立\n0 0 2 4 0 2 x x y y y\n+−==\n，解得\n0 1 1 0\n4 4, 2 y x y x−==，\n联立\n0 0 2 4 0 2 x x y y y\n+−== −\n，解得\n0 2 2 0\n4 4, 2 y x y x+== −，\n所以\n0 0 2 1 0 0 0 0 1 2 0 2 0 2 0 0 0 0\n4 4 4 4 4 4 4 4\ny x x x x y x S\ny S x x x y x x\n−−−−−===+−−−−\n2 0 0 0 2 0 0 0\n2 4 2 2 4 2 y y y y y y−−==−−+\n，\n()\n()\n()\n()\n2\n0 2 2 2 2 2 0 0 0 0 0 0 0 0\n2 2 2 2 2 2 0 0 0 0 0 0 0 0\n0\n4 4 4 4 1 4 1 4 2 4 4 2 2 4 4 4 1 4 1 4 2 4 4 4\ny\ny x y y x OA y y y OB y…（后略，见原卷）",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "圆锥曲线",
+   "三角函数"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-20",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 20,
+  "type": "解答",
+  "knowledge": [
+   "导数",
+   "函数与方程"
+  ],
+  "difficulty": "中",
+  "stem": "函数( ) f x 的定义域为ln(1)( 1,),\n(0) 0,( ) 1 x f f x x+−+==+\n，1l 为( ,( ))(0) A a f a a 处的切线．\n（1）( ) f x的最大值；\n（2）1 0 a−，除点A 外，曲线( ) y f x=均在1l 上方；\n（3）若0 a 时，直线2l 过A 且与1l 垂直，1l ，2l 分别于x 轴的交点为1 x 与2x ，求1 2\n2 1\n2a x x x x−−−的取值范\n围．",
+  "options": [],
+  "answer": "（1）1 e",
+  "rubric": [],
+  "analysis": "（2）证明见解析 （3）\n2\n2\ne 1[,1) e 1−+\n【分析】（1）利用导数判断其单调性，即可求出最大值；\n（2）求出直线1l 的方程，再构造函数( ) h x ，只需证明其最小值（或者下确界）大于零即可；\n（3）求出直线2l 的方程，即可由题意得到1 2, x x 的表示，从而用字母a 表示出\n1 2\n2 1\n2a x x x x−−−，从而求出范\n围.\n【小问1 详解】\n设( )( ) g x f x=，( )\n()()\n()\n()() 2 2\n1 1 ln 1 1 ln 1 1 1 1\nx x x x g x\nx x\n+−+−++=\n++=，\n由( ) 0 g x=可得e 1 x =−，当() 1,e 1 x−−时，( ) 0 g x，( ) g x 单调递增，\n当() e 1, x−+时，( ) 0 g x，( ) g x 单调递减，\n所以( ) f x的最大值为() 1 e 1 e f −=.\n【小问2 详解】\n因为( )() ln 1\n1\na f a a\n+=+，所以直线1l的方程为( )()() ln 1\n1\na y f a x a a\n+−=−+\n，即\n()()( ) ln 1\n1\na y x a f a a\n+=−++\n，\n设( )( )()()( ) ln 1\n1\na h x f x x a f a a\n+=−−++\n，( )()()( )( ) ln 1 ln 1\n1 1\nx a h x f x f a x a\n++=−=−++，\n由（1）可知，( ) f x在() 1,e 1 x−−上单调递增，而1 0 a−，\n所以，当1 x a−时，( ) 0 h x，( ) h x 单调递减，\n当0 x a时，( ) 0 h x，( ) h x 单调递增，且( )( ) 0 0 f a f=，\n而当0 x 时，( )() ln 1 0 1\nx f x x\n+\n+=，所以总有( )( ) f x f a，( ) h x 单调递增\n故( )( ) h x h a，从而命题得证；\n【小问3 详解】\n由( )() ln 1\n1\nx f x x\n+=+可设( )() 2 ln 1\n2\nx f x C+=+，又( ) 0 0 f=，所以0 C =，即( )() 2 ln 1 2 x f x+=，\n因为直线1l 的方程为() ()() 2 ln 1 ln 1 1 2 a a y x a a++=−++\n，易知0 a ，\n所以直线2l 的方程为\n()()() 2 ln 1 1 ln 1 2\na a y x a a\n++= −−++\n,\n()()\n1\n1 ln 1\n2\na a x a++=−，\n()()\n3\n2\nln 1\n2 1\na x a a\n+=++\n.\n所以\n…（后略，见原卷）",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "导数",
+   "函数与方程"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2025-bj-21",
+  "subject": "数学",
+  "year": 2025,
+  "paper": "北京卷",
+  "questionNo": 21,
+  "type": "解答",
+  "knowledge": [
+   "集合"
+  ],
+  "difficulty": "中",
+  "stem": "()1,2,3,4,5,6,7,8 ,,, i i i i A M x y x A y A==∣，从M 中选出n 个有序数对构成一列：\n()() 1 1,,,, n n x y x y．相邻两项() () 1 1,,, i i i i x y x y++满足：\n1\n1\n3\n4\ni i\ni i\nx x\ny y\n+\n+\n−=\n−=\n或\n1\n1\n4 3\ni i\ni i\nx x y y\n+\n+\n−=−=\n，称为k 列．\n（1）若k 列的第一项为(3,3) ，求第二项．\n（2）若为k 列，且满足i 为奇数时，{1,2,7,8}ix ：i 为偶数时，{3,4,5,6}ix ；判断：(3,2) 与\n(4,4) 能否同时在中，并说明；\n（3）证明：M 中所有元素都不构成k 列．",
+  "options": [],
+  "answer": "（1）() 6,7 或() 7,6",
+  "rubric": [],
+  "analysis": "（2）不能，理由见解析\n（3）证明过程见解析\n【分析】（1）根据新定义即可得解；\n（2）假设(3,2) 与(4,4) 能同时在中，导出矛盾，从而得出(3,2) 与(4,4) 不能同时在中的结论；\n（3）假设全体元素构成一个k 列，通过构造导出矛盾，从而得到要证明的结论.\n【小问1 详解】\n根据题目定义可知，\n1\n1\n3 4\ni i\ni i\nx x y y\n+\n+\n==\n或\n1\n1\n4\n3\ni i\ni i\nx x\ny y\n+\n+\n==\n，\n若第一项为() 3,3 ，显然2 0 x =或1−不符合题意（不在集合A 中），所以下一项是() 6,7 或() 7,6 ；\n【小问2 详解】\n假设二者同时出现在中，由于k 列取反序后仍是k 列，故可以不妨设() 3,2 在() 4,4 之前.\n显然，在k 列中，相邻两项的横纵坐标之和的奇偶性总是相反的，所以从() 3,2 到() 4,4 必定要向下一项走\n奇数次.\n但又根据题目条件，这两个点的横坐标均在中，所以从() 3,2 到() 4,4 必定要向下一项走偶数次.\n这导致矛盾，所以二者不能同时出现在中.\n【小问3 详解】\n法1：若M 中的所有元素构成k 列，考虑k 列中形如()(),,{1,2,7,8}i i i i x y x y 的项，\n这样的项共有16 个，由题知其下一项为() 1 1 1 1,,,{3,4,5,6}i i i i x y x y++++ ，共计16 个，\n而() 1 1,(3,3),(6,3),(3,6),(6,3) i i x y++，因为只能6 由2 来，3 只能由7 来，\n横、纵坐标不能同时相差4，这样下一项只能有12 个点，\n即对于16 个(), i i x y，有12 个() 1 1, i i x y++与之相对应，矛盾．\n综上，M 中所有元素都无法构成k 列．\n法2：全体元素构成一个k 列，则64 n =.\n设()1, 1,2,7,8 , 1,2,3,4,5,6,7,8 T x y x y=，\n()2, 3,4,5,6 , 1,2,3,4,5,6,7,8 T x y x y=.\n则1T 和2 T 都包含32 个元素，且1T 中元素的相邻项必定在2 T 中.\n如果存在至少两对相邻的项属于2 T ，那么属于2 T 的项的数目一定多于属于1T 的项的数目，\n所以至多存在一对相邻的项属于2 T .\n如果存在，则这对相邻的项的序号必定形如2m 和2 1 m + ，\n否则将导致属于2 T 的项的个数比属于1T 的项的个数多2，此时1,2,3,,31 m =\n.\n从而这个序列的前2m 项中，第奇数项属于1T ，第偶数项属于2 T ；\n这个序列的后64 2m−项中，第奇数项属于2 T ，第偶数项属于1T .\n如果不存在相邻的属于2 T …（后略，见原卷）",
+  "source": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2025",
+  "verified": false,
+  "tags": [
+   "集合"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2026-bj-1",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 1,
+  "type": "选择",
+  "knowledge": [
+   "集合"
+  ],
+  "difficulty": "中",
+  "stem": "已知集合M = {x | −1 < x < 3}，N = {x | x ⩾2}，则M ∪N =（）",
+  "options": [
+   "A. {x | x > −1}",
+   "B. {x | x < 3}",
+   "C. {x | x ⩾2}",
+   "D. {x | 2 ⩽x < 3}"
+  ],
+  "answer": "B",
+  "rubric": [],
+  "analysis": "【详解】因为| 1 3 ,|2 M x x N x x，则1 1, M N x x .",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "集合"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2026-bj-2",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 2,
+  "type": "选择",
+  "knowledge": [
+   "复数"
+  ],
+  "difficulty": "中",
+  "stem": "已知复数z1 = 3 −2i，z2 = −5 + 4i，则|z1 + z2| =（）",
+  "options": [
+   "A. √ 2",
+   "B. 2",
+   "C. 2 √ 2",
+   "D. 8"
+  ],
+  "answer": "A",
+  "rubric": [],
+  "analysis": "【详解】由题意1 2 3 1 2 4 2 2 z z i i，\n则2 2 1 2 2 2 2 2 z z.",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "复数"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2026-bj-3",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 3,
+  "type": "选择",
+  "knowledge": [
+   "圆锥曲线"
+  ],
+  "difficulty": "中",
+  "stem": "已知双曲线x2\na2 −y2\n4 = 1 (a > 0) 的渐近线方程为y = ±2 3x，则a =（）",
+  "options": [
+   "A. √ 3",
+   "B. 3",
+   "C. 6",
+   "D. 9"
+  ],
+  "answer": "B",
+  "rubric": [],
+  "analysis": "【分析】根据渐近线方程结合已知双曲线方程列式计算求解.\n【详解】因为双曲线为\n2 2\n2 1 4 x y a ，则渐近线为2 y x a，\n又因为渐近线为2 3 y x，且0 a ，所以3 a .",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "圆锥曲线"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2026-bj-4",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 4,
+  "type": "选择",
+  "knowledge": [
+   "数列",
+   "排列组合"
+  ],
+  "difficulty": "中",
+  "stem": "在(a −√x)7 的展开式中，若x2 的系数为280，则实数a =（）",
+  "options": [
+   "A. 2",
+   "B. −2",
+   "C. 1",
+   "D. −1"
+  ],
+  "answer": "A",
+  "rubric": [],
+  "analysis": "【详解】二项式7() a x的展开式的通项为7 7 2 1 7 7 C() C\n( 1)\nk k k k k k k kT a x a x，其中{0,1,2,,7}k .\n令2 2 k ，解得4 k ，则2x 项的系数为4 7 4 4 7 C\n( 1) a .\n∵\n4 7 C 35，\n4\n( 1) 1，且已知2x 的系数为280 ，\n∴3 35 280 a ，即3 8 a ，解得2 a .",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "数列",
+   "排列组合"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2026-bj-5",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 5,
+  "type": "选择",
+  "knowledge": [
+   "导数",
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "下列函数中，是奇函数且在其定义域上单调递增的为（）",
+  "options": [
+   "A. y =1 x2 + 1",
+   "B. y = 2−x −2x",
+   "C. y = sin x",
+   "D. y = ln 5 + x 5 −x"
+  ],
+  "answer": "D",
+  "rubric": [],
+  "analysis": "【详解】A，在2\n1 1 f x x中，R x，则\n\n2 2\n1 1 1 1 f x f x x x，函数为偶函数，故错误；\nB，在sin f x x中，R x，函数为奇函数，但在定义域上不单调递增，故错误；\n方法一：\nC，在2 2 x x f x中，R x，则2 2 x x f x f x，\n2 ln 2 2 ln 2 0 x x f x，函数单调递减，故错误；\nD，在5 ln 5\nx f x x\n中，5 0 5 x x，解得5 5 x，\nln 5 ln 5 f x x x，则ln 5 ln 5 f x x x f x为奇函数，\n\n2 2\n5 5 1 1 10 0 5 5 25 25\nx x f x x x x x\n\n\n，即函数在定义域上单调递增，故正确.\n法二：\nC，在2 2 x x f x中，R x，则2 2 x x f x f x，为奇函数，\n∵2 x y和2x y 是减函数，\n∴函数2 2 x x f x单调递减，故错误；\nD，在5 ln 5\nx f x x\n中，5 0 5 x x，解得5 5 x，\nln 5 ln 5 f x x x，ln 5 ln 5 f x x x f x为奇函数，\n∵ln 5 y x和ln 5 y x是增函数，则f x 为增函数，\n∴函数5 ln 5\nx f x x\n单调递增，故正确.",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": true,
+  "tags": [
+   "导数",
+   "三角函数"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2026-bj-6",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 6,
+  "type": "选择",
+  "knowledge": [
+   "不等式",
+   "向量"
+  ],
+  "difficulty": "中",
+  "stem": "已知向量a, b 满足a = (−3, 0)，|a −b| = 1，则（）",
+  "options": [
+   "A. |b| 的最小值为1",
+   "B. |b| 的最小值为3",
+   "C. |b| 的最大值为3",
+   "D. |b| 的最大值为4"
+  ],
+  "answer": "D",
+  "rubric": [],
+  "analysis": "【分析】根据向量坐标模长公式计算结合绝对值不等式计算求解.\n【详解】因为2 a b\n，且2,0 a \n\n，则2 a \n，\n所以2 2 4 b a a b a a b\n，\n所以当,a a b\n反向时，b\n\n取最大值为4.",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "不等式",
+   "向量"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2026-bj-7",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 7,
+  "type": "选择",
+  "knowledge": [
+   "数列"
+  ],
+  "difficulty": "中",
+  "stem": "已知{an}, {bn} 均为无穷数列，则“存在常数M，使得an ⩽M ⩽bn (n = 1, 2, · · · )”是“an ⩽bn (n =\n1, 2, · · · )”的（）",
+  "options": [
+   "A. 充分不必要条件",
+   "B. 必要不充分条件",
+   "C. 充要条件",
+   "D. 既不充分也不必要条件"
+  ],
+  "answer": "A",
+  "rubric": [],
+  "analysis": "【分析】通过验证充分性与必要性，即可得出结论.\n【详解】由题意，\nna，nb是无穷数列，\n验证充分性：\n当存在常数M ，使1,2,3, n n a M b n时，\n1,2,3, na M n，1,2,3, n M b n，\n1,2,3, n n a b n显然成立，\n验证必要性：\n当na n，\n2 nb n时，此时满足n n a b,\n假设存在常数M ，使1,2,3, n n a M b n成立，\n当n 时，na n，\n2 nb n，\n此时，M 需同时“不小于无限增大的n ”和“不大于无限增大的2 n ”，\n但不存在这样的固定常数M ，\n∴当n n a b时，无法必然推出“存在常数M ”，即必要性不成立，\n∴“存在常数M ，使1,2,3, n n a M b n”是“1,2,3, n n a b n”的充分不必要条件.",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "数列"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2026-bj-8",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 8,
+  "type": "选择",
+  "knowledge": [
+   "三角函数",
+   "不等式"
+  ],
+  "difficulty": "中",
+  "stem": "设函数f(x) = sin(x + φ) (0 < φ < 2π)。若将y = f(x) 的图象沿x 轴的正方向平移3φ 个单位长度，所得\n图象与y = f(x) 的图象关于x 轴对称，则满足条件的φ 的个数为（）",
+  "options": [
+   "A. 1",
+   "B. 2",
+   "C. 3",
+   "D. 4"
+  ],
+  "answer": "C",
+  "rubric": [],
+  "analysis": "【分析】平移后函数为sin(2 ) x，与sin() x关于x 轴对称可知函数值互为相反数，利用正弦相等得方程，排除\n不恒成立情形，得到的取值个数.\n【详解】将( ) sin() f x x向右平移3个单位得\n( )(3 ) sin(3) sin(2 ) g x f x x x.\n由题意，( ) g x 与( ) f x 的图像关于x 轴对称，即( )( )g x f x 恒成立，\n即sin(2 ) sin() sin() x x x. 分两种情形讨论：\n①2 2 π2 2 πx x k x k kZ ，对任意x 不恒成立，舍去；\n②2π() 2 ππ2 πx x k x k kZ ，化简得\n2π2 π3π2 πk k，即π (1 2 ) 3 k.\n由0 2π得π0(1 2 ) 2 π1, 2, 3 3 k k，\n对应π5π,π, 3 3，因此的取值个数为3 个.",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "三角函数",
+   "不等式"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2026-bj-9",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 9,
+  "type": "选择",
+  "knowledge": [
+   "不等式"
+  ],
+  "difficulty": "中",
+  "stem": "为纪念红军长征胜利90 周年，某校组织高一和高二两个年级的学生去甲、乙两个红色教育基地进行研学，\n每位学生选择其中一个基地参加。已知该校高一学生人数多于高二学生人数。若选择甲基地的学生人数多于选择乙基地的学生人数，则（）",
+  "options": [
+   "A. 选择甲基地的高一学生人数多于选择乙基地的高一学生人数",
+   "B. 选择甲基地的高一学生人数多于选择乙基地的高二学生人数",
+   "C. 选择甲基地的高二学生人数不多于选择乙基地的高一学生人数",
+   "D. 选择甲基地的高二学生人数不多于选择乙基地的高二学生人数"
+  ],
+  "answer": "B",
+  "rubric": [],
+  "analysis": "【分析】设出高一、高二去甲、乙地的人数，根据题目条件建立不等关系，即可得出结论.\n【详解】由题意，设高一学生去甲地的人数为A ，去乙地的人数为B ，\n高二学生去甲地的人数为C ，去乙地的人数为D ，\n∴高一总人数：A B，高二总人数C D，前往甲地的学生人数：A C，前往乙地的学生人数：B D，\n∵高一总人数多于高二总人数，前往甲地的全体学生总数多于前往乙地的全体学生总数，\n∴\nA B C D A C B D\n，由不等式的性质，两侧分别相加并化简得A D，\n∴高一学生去甲地的人数多于高二学生去乙地的人数，故B 正确，A，C，D 均错误.",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": true,
+  "tags": [
+   "不等式"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2026-bj-10",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 10,
+  "type": "选择",
+  "knowledge": [
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "曲柄摇杆机构可以实现旋转运动与摆动运动的相互转化，被广泛应用于多个领域。已知从某曲柄摇杆机构\n中可抽象出如图所示的平面图形ABCD，其中A, B 为定点，C, D 为动点，AB = 4，BC = 5\n2，CD = 3，\nAD = 1，则cos ∠ABC 的取值范围是（）\nA B\nD\nC",
+  "options": [
+   "A. [ 5 16, 53 80 ]",
+   "B. [ 5 16, 73 80 ]",
+   "C. [ 5 12, 53 80 ]",
+   "D. [ 5 12, 73 80 ]"
+  ],
+  "answer": "A",
+  "rubric": [],
+  "analysis": "【分析】根据边长范围结合余弦定理计算求解范围.\n【详解】因为1, 3 AD CD，则3 1 1 3 AC，即得2 4 AC，\n所以ABC中，\n2 2 25 89 16 4 4 cos 5 20 2 4 2\nAC AC ABC\n\n所以\n2 2 2 89 89 89 4 2 25 73 4 4 4 cos 80 20 20 20 80\nAC ABC\n，\n所以cos ABC的范围为5 73, 16 80\n.",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "三角函数"
+  ],
+  "needsFigure": true
+ },
+ {
+  "id": "math-2026-bj-11",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 11,
+  "type": "解答",
+  "knowledge": [
+   "待标注"
+  ],
+  "difficulty": "中",
+  "stem": "若直线ax + y = 0 与圆(x −2)2 + (y −2)2 = 4 相切，则a =．",
+  "options": [],
+  "answer": "0",
+  "rubric": [],
+  "analysis": "【详解】圆\n2 2(2)(2) 4 x y的圆心为(2,2) C，半径2 r .\n由直线0 ax y与圆相切，则得2\n2 2 2 1\na d\na\n\n，\n解得0 a .",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "待标注"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2026-bj-12",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 12,
+  "type": "解答",
+  "knowledge": [
+   "导数",
+   "数列"
+  ],
+  "difficulty": "中",
+  "stem": "已知公差为d 的等差数列{an} 的前n 项和为Sn．若S6 = 6a6 + 30，则d =，使得Sn ⩽S5 对所有n 都成立的一个a1 的取值为．",
+  "options": [],
+  "answer": "29（答案不唯一，满足1 8 10 a即可）",
+  "rubric": [],
+  "analysis": "【分析】利用等差数列前n 项和公式与通项公式，代入已知等式建立关于公差d 的方程求解；由5 nS S恒成立可知5S\n为前n 项和的最大值，结合数列的单调性得到5 0 a 且6 0 a ，代入公差2 d 解不等式即可得到1a 的取值范围，选\n取范围内任意值即可.\n【详解】等差数列的前n 项和公式为1\n(1) 2 n\nn n S na d，通项公式为1(1) na a n d.\n∵6 1 1\n6 5 6 6 15 2 S a d a d，6 1 5 a a d，\n∴6 1 1 6 6(5 ) 6 30 a a d a d.\n由6 6 6 30 S a，得1 1 6 15 6 30 30 a d a d，\n消去等式两侧的1 6a ，整理得15 30 d，解得2 d .\n∵2 0 d ，等差数列{ }na为递减数列，且5 nS S恒成立，\n∴5S 为前n 项和的最大值，即数列前5项非负，第6 项及以后非正，即5\n6\n0\n0\na\na\n\n，\n代入通项公式得\n1 1\n1 1\n4 8 0 5 10 0 a d a a d a\n，解得1 8 10 a，\n取1 9 a 即为符合条件的一个取值.",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "导数",
+   "数列"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2026-bj-13",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 13,
+  "type": "解答",
+  "knowledge": [
+   "待标注"
+  ],
+  "difficulty": "中",
+  "stem": "我国在机器人技术领域取得了一系列重要成就．在处理机器人语音信号时，常用公式F(f) = k lg\n(\n1 + f 700\n)\n（其中常数k > 0）将声音频率f (单位: Hz) 转换为F(f)．若F(f) 的取值范围是[k lg 2, 3k lg 2]，则f 的取\n值范围是．",
+  "options": [],
+  "answer": "700,4900",
+  "rubric": [],
+  "analysis": "【详解】由题意lg 2 lg 1 3lg 2 lg8 700 f\n，则2 1 8 700 f，解得700 4900 f，\n所以f 的取值范围为700,4900 .",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "待标注"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2026-bj-14",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 14,
+  "type": "解答",
+  "knowledge": [
+   "立体几何",
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "如图，在三棱锥A −BCD 中，AB = AC = AD = 2\n√\n2，BC = BD = 2，CD = 2√\n3．该三棱锥的底面积为，体积为．\nA\nC\nB\nD",
+  "options": [],
+  "answer": "3 2 3 3",
+  "rubric": [],
+  "analysis": "【分析】先由底面三角形BCD 的边长求面积；再由AD AB AC，可知点A 在底面BCD 上的投影O为BCD△的\n外心，由此求出三棱锥的高.\n【详解】\n法一：底面三角形BCD 中，2 BD BC，2 3 DC .\n取DC 中点E ，连接BE ，则BE DC，3 DE EC.\n在Rt BDE中，2 2 4 3 1 BE BD DE，\n故底面面积1 1 2 3 1 3 2 2 BCD S DC BE.\n由2 2 AB AC AD可知，点A 在底面BCD 上的投影O为BCD△的外心.\n在BCD△中，由余弦定理得\n2 2 2 2 2 2 3 4 4 12 1 cos 2 2 2 8 2 DBC\n\n，\n且0 180 DBC，故120 DBC.\n由正弦定理，BCD△的外接圆半径\n2 3 2 2sin 3 2 2\nDC R DBC\n，\n则高\n2 2 2 2 2 2 2 8 4 2 h AO AB R，\n三棱锥A BCD的体积1 1 2 3 3 2 3 3 3 BCD V S h.\n综上，底面面积为3 ，体积为2 3 3.\n法二：在BCD△中，已知2 BD BC，2 3 DC .\n由余弦定理得\n2 2 2 2 2 2 3 4 4 12 1 cos 2 2 2 8 2 DBC\n\n，\n且0 180 DBC，故120 DBC，3 sin120 2.\n所以底面面积1 1 3 sin 2 2 3 2 2 2 BCD S BD BC DBC.\n由2 2 AB AC AD可知，点A 在底面BCD 上的投影O为BCD△的外心.\n由正弦定理，BCD△的外接圆半径\n2 3 2 2sin 3 2 2\nDC R DBC\n，\n则高\n2 2 2 2 2 2 2 8 4 2 h AO AB R，\n三棱锥A BCD的体积1 1 2 3 3 2 3 3 3 BCD V S h.\n综上，底面面积为3 ，体积为2 3 3.",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "立体几何",
+   "三角函数"
+  ],
+  "needsFigure": true
+ },
+ {
+  "id": "math-2026-bj-15",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 15,
+  "type": "解答",
+  "knowledge": [
+   "导数",
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "已知c 是非负常数，函数f(x) = |x2 −cos x −c2|．给出下列四个结论：\nx f(x) 在区间[−1, 1] 上有最小值和最大值；y 当c = 1 时，f(x) 在区间[1, 2] 上有最大值；z 当c = 0 时，方程f(x) = 1 的解集有3 个元素；{ 当c > 0 时，方程f(x) = c 的解集有4 个元素．其中正确结论的序号是．",
+  "options": [],
+  "answer": "①②③④",
+  "rubric": [],
+  "analysis": "【分析】①，构造函数\n2 2 cos g x x x c并求其单调性和奇偶性，求出f x 的奇偶性，分g x 在1,1内有零点\n和g x 在1,1内无零点两种情况讨论，即可判断；②，求出f x 在c 取任意实数的单调性，结合零点存在性定理\n即可求出1 f x 时x 的值，即可判断；③，求出f x 在1,2 上的单调性，即可判断；④，求出\n2 0 1 f c c，\n结合f x 单调性即可得出与直线y c的交点个数，即可判断.\n【详解】由题意，\n①在\n2 2 cos g x x x c中，2 sin g x x x，\n2 1 1 cos1 g c，\n2 2 2 2 cos cos g x x x c x x c g x，函数为偶函数，\n在2 sin h x g x x x中，2 cos 0 h x x，\n∴函数2 sin h x g x x x单调递增，\n∵0 0 0 0 0 h g，\n∴当0 x 时，0 h x g x，当0 x 时，0 h x g x，\n∴g x 在,0上单调递减，在0, 上单调递增，\n∴函数在0 x 处取最小值，\n2 2 0 0 cos0 1 g c c，\n在\n2 2 cos f x x x c中，\n2 2 2 2 cos cos f x x x c x x c f x，为偶函数，\n当g x 在1,1内有零点时，\n即1 1,0 x，2 0,1 x ，使得0 g x ，\n此时f x 在1 1, x，2 0, x上单调递减，在1,0 x，2,1 x上单调递增，\n1 2 0 f x f x，\n2 0 0 1 f g c，\n2 1 1 1 cos1 f g c，\n∵2 2 1 1 cos1 c c，\n∴0 1 f f，\n∴f x 在1 x x和2 x x处取最小值，min 0 f x，\n在0 x 处取最大值，\n2 max 1 f x c\n当g x 在1,1内无零点时，\n2 2 cos f x g x x x c，\nf x 在1,0上单调递增，在0,1 上单调递减，\n∴f x 在1 x 处取得最小值，\n2 min 1 1 cos1 f x f c，\n在0 x 处取得最大值，\n2 2 max 0 0 cos0 1 f x f c c…（后略，见原卷）",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "导数",
+   "三角函数"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2026-bj-16",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 16,
+  "type": "解答",
+  "knowledge": [
+   "导数",
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "（本小题13 分）\n设函数f(x) = 2 sin ωx cos φ + 2 cos ωx sin φ (ω > 0, |φ| < π\n2 )．已知f(x) 的最小正周期为π，且f(π\n4\n)\n= 1，f(0) > 0．\n( I ) 求ω, φ 的值；\n( II ) 求f(x) 的单调递减区间．",
+  "options": [],
+  "answer": "(1) 2，π3",
+  "rubric": [],
+  "analysis": "(2)π7ππ, π12 12 k k k\nZ\n【分析】（1）利用两角和正弦公式化简可得2sin f x x，结合正弦型函数周期公式列方程求，再由\nπ0 0, 1 4 f f \n列式求；\n（2）根据正弦型函数单调区间求法求结论.\n【详解】（1）因为2sin cos 2cos sin f x x x，\n所以2sin f x x，\n又f x 的最小正周期为π，0，\n所以2ππ，所以2，\n因为π0 0, 1 4 f f \n，\n所以sin 0，π2sin 2 1 4，\n所以π0 2，1 cos 2，\n所以π3，\n所以π2sin 2 3 f x x\n，\n（2）令ππ3π2 π2 2 π2 3 2 k x k，k Z ，可得π7πππ12 12 k x k，k Z ，\n函数π2sin 2 3 f x x\n的单调递减区间为π7ππ, π12 12k kk Z .",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "导数",
+   "三角函数"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2026-bj-17",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 17,
+  "type": "解答",
+  "knowledge": [
+   "概率统计"
+  ],
+  "difficulty": "中",
+  "stem": "（本小题13 分）\n为了了解某校高三年级学生的数学学习情况，随机抽查了200 名高三年级学生某次考试的数学成绩，整理成下表：\n成绩[81, 94)[94, 107)[107, 120)[120, 135)[135, 150]\n人数40 60 60 32 8\n假设学生的数学成绩相互独立．用频率估计概率．\n( I ) 估计该校高三年级学生这次考试的数学成绩低于120 的概率；\n( II ) 从该校高三年级学生中随机抽取4 人，估计在这次考试中，2 人的数学成绩不低于120 且2 人的数学\n成绩低于94 的概率；\n(III) 为分析该校高三年级学生的数学学习情况，可采用三种方法：将样本中每名学生数学成绩所在区间的左\n端点值、中点值和右端点值视为该生的数学成绩．分别将这三种方法得到的三组数学成绩的方差记为s2\n左、s2\n中和s2\n右，判断s2\n左、s2\n中和s2\n右的大小关系．（结论不要求证明）",
+  "options": [],
+  "answer": "(1)0.8",
+  "rubric": [],
+  "analysis": "(2) 6\n625\n(3)右左中2 2 2 s< s < s\n【分析】（1）先求样本中数学成绩低于120分的频率，再由频率估计概率；\n（2）先分别求事件成绩不低于120分的概率和事件成绩小于94分的概率，再由独立事件概率乘法公式求结论；\n（3）根据方差公式分别求\n2 2 2,, s s s右左中，比较大小可得结论.\n【详解】（1）由已知样本中数学成绩低于120分的频率为40 60 60 4 200 5，\n所以数学成绩低于120分的概率为0.8，\n（2）从学校随机抽取一人，该学生成绩不低于120分的概率为1\n5 ，\n小于94分的概率为1\n5 ，\n所以从学校随机抽取4 人，2 人不低于120且2 人小于94的概率为\n2 2 2 4\n1 1 6 5 5 625 C \n，\n（3）每组数据取左端的值记为ix ，1,2,3,4,5 i ，\n每组数据取中间的值记为iy ，1,2,3,4,5 i ，\n每组数据取右端的值记为iz ，1,2,3,4,5 i ，\n由已知1 81 x ，2 94 x ，3 107 x ，4 120 x ，5 135 x ，\n所以81 40 94 60 107 60 120 32 135 8\n101.1 200 x，\n2 2 2 2 2 2 1 81 101.1 40 94 101.1 60 107\n101.1 60 120 101.1 32 135 101.1 8\n209.49 200 s左\n由已知1",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "概率统计"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2026-bj-18",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 18,
+  "type": "解答",
+  "knowledge": [
+   "立体几何",
+   "三角函数"
+  ],
+  "difficulty": "中",
+  "stem": "（本小题14 分）\n如图，在直三棱柱ABC −A1B1C1 中，D, E 分别为AC, A1B1 的中点，AB = AC = 2，∠BAC = 90◦，BB1 =\n√\n2．\n( I ) 求证：DE // 平面BCC1B1；\n( II ) 设点P 在△A1B1C1 的内部，PE // B1C1．再从条件x、条件y、条件z这三个条件中选择一个作为已\n知，使点P 的位置唯一确定，求平面PAD 与平面PDE 夹角的余弦值．条件x：PA = PD；条件y：PA ⊥BC；条件z：BB1 // 平面PDE．\n注：如果选择的条件不符合要求，第(II) 问得0 分；如果选择多个符合要求的条件分别解答，按第一个解答计分．\nE\nD\nP\nB\nC A\nA1\nB1\nC1",
+  "options": [],
+  "answer": "(1)解法一：取BC 的中点F ，连接DF ，1B F ，",
+  "rubric": [],
+  "analysis": "因为, D F 分别为AC ，BC 的中点，则/ /DF AB ，且1 2 DF AB，\n又因为1 1 ABB A 为矩形，且E 为1 1 A B 的中点，则1/ /B E AB ，且1\n1 2 B E AB，\n可得1/ /DF B E ，且1 DF B E，可知1 DFB E 为平行四边形，则1/ /DE B F ，\n且DE 平面1 1 BB C C ，1B F 平面1 1 BB C C ，所以/ /DE平面1 1 BB C C ；\n解法二：设1 1 AC ，AB 的中点分别为G ，H ，连接DG ，GE ，EH ，DH ，\n因为, D G 分别为AC ，1 1 AC 的中点，则1/ /DG CC ，1/ /DG AA ，\n且DG 平面1 1 BB C C ，1 CC 平面1 1 BB C C ，所以/ /DG平面1 1 BB C C ，\n又因为, G E 分别为1 1 AC ，1 1 A B 的中点，则1 1/ /GE B C ，\n且GE 平面1 1 BB C C ，1 1 B C 平面1 1 BB C C ，所以//GE平面1 1 BB C C ，\n又因为, E H 分别为1 1 AC ，AC 的中点，则1/ /EH AA ，\n可得/ /EH DG ，可知,,, E H D G 四点共面，\n因为DG GE G，, DG GE 平面DEG，则平面/ /DGEH平面1 1 BB C C ，\n且DE 平面DGEH ，所以/ /DE平面1 1 BB C C ；\n解法三：以A 为坐标原点，1,, AB AC AA 分别为, , x y z 轴，建立空间直角坐标系，\n则0,0,0 A，2,0,0 B，0,2,0 C，1 0,0, 2 A，1 2,0, 2 B，1 0,2, 2 C，\n且0,1,0 D，1,0, 2 E，\n可得1, 1, 2 DE\n，1 0,0, 2 BB \n，2, 2,0 CB \n，\n设平面1 1 BB C C 的法向量为1 1 1 1,, n x y z\n，则\n1 1 1\n1 1 1\n2 0\n2 2 0\nn BB z\nn BC x y\n\n\n，\n令1 1 x ，则1 1 y ，1 0 z ，可得1 1,1,0 n \n，\n因为1 1 1 0 0 DE n\n，即1 DE n\n，\n因为DE 平面1 1 BB C C ，所以/ /DE平面1 1 BB C C .\n(2) 2\n3\n【分析】（1）解法一：作辅助线，可证1/ /DE B F ，根据线面平行的判定定理分析证明；解法二：作辅助线，可证\n平面/ /DGEH平面1 1 BB C C ，根据面…（后略，见原卷）",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "立体几何",
+   "三角函数"
+  ],
+  "needsFigure": true
+ },
+ {
+  "id": "math-2026-bj-19",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 19,
+  "type": "解答",
+  "knowledge": [
+   "圆锥曲线",
+   "不等式"
+  ],
+  "difficulty": "中",
+  "stem": "（本小题15 分）\n已知椭圆E : x2\na2 + y2\nb2 = 1 (a > b > 0) 的一个顶点为(2, 0)，离心率为1\n2．过点A(1, 1) 且斜率为k (k̸ = ±1)\n的直线与椭圆E 交于不同的两点B, C．点B 关于直线y = x 的对称点为D，直线CD 与直线y = x 交于点Q．设△ABQ 与△ACQ 的面积分别为S△ABQ 与S△ACQ．\n( I ) 求椭圆E 的方程；\n( II ) 若|S△ABQ −S△ACQ| = 5\n8，求k 的值．",
+  "options": [],
+  "answer": "(1)",
+  "rubric": [],
+  "analysis": "2 2\n1 4 3 x y\n(2) 2 4 k \n【分析】（1）利用顶点坐标及离心率计算即可得；\n（2）设出直线BC l，联立曲线方程可得与交点横坐标有关韦达定理，结合题目所给条件计算可得点D 、点Q 坐标，\n再利用点到直线距离公式与两点间距离公式可表示出ABQ S△与ACQ S△，结合题目所给条件与韦达定理计算即可得解.\n【详解】（1）由题意可得2 a ，则\n2 2 2 4 1 2 2 c a b b e a a\n，即3 b ，故E 的方程为\n2 2\n1 4 3 x y；\n（2）由题意可得: 1 1 BC l y k x，设1 1, B x y、2 2, C x y，\n由B 关于直线y x对称的点为D ，则1 1, D y x ，\n联立\n\n2 2\n1 4 3 1 1\nx y\ny k x\n\n，消去y 得：2 2 2 4 3 8 1 4 8 8 0 k x k k x k k，\n由\n2 2 1 1 7 1 4 3 12，故A 在椭圆内部，故0恒成立，有\n1 2 2\n8 1\n4 3\nk k x x k\n\n、\n2\n1 2 2\n4 8 8 4 3 k k x x k\n\n，\n则1 2 1 2 1 2 1 1 1 1 2 2 y y k x k x k x x k，\n2 2 2 1 2 1 2 1 2 1 2 1 1 1 1 2 1 y y k x k x k x x k k x x k k，\n2 1 1 1 2 1\n: CD\ny x l y x y x x y，联立\n2 1 1 1 2 1\ny x y x y x x y\ny x\n\n，\n则2 1 1 1 2 1\ny x x x y x x y，即2 1 2 1 2 1 1 1 2 1 x y x y x x y x y x x y，\n整理得\n1 2 1 2\n1 2 1 2\nx x y y x x x y y，即\n1 2 1 2 1 2 1 2\n1 2 1 2 1 2 1 2\n, x x y y x x y y Q x x y y x x y y\n\n，\n点B 到直线AQ 的距离\n1 1 1 2\nx y d，点C 到直线AQ 的距离\n2 2 2 2\nx y d，\n又2 1 Q AQ x，则\n1 1 1 2 1 2 2 ABQ Q\nx y S x，\n2 2 1 2 1 2 2 ACQ Q\nx y S x，\n故\n1 1 2 2 …（后略，见原卷）",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "圆锥曲线",
+   "不等式"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2026-bj-20",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 20,
+  "type": "解答",
+  "knowledge": [
+   "导数",
+   "函数与方程"
+  ],
+  "difficulty": "中",
+  "stem": "（本小题15 分）\n设函数f(x) = x2 + mx −4enx−1（n 是整数）．已知曲线y = f(x) 在点(−1, f(−1)) 处的切线方程为4x + e2y + e2 + 8 = 0．\n( I ) 求m, n 的值；\n( II ) 求f(x) 的极值点个数；\n(III) 求直线l : y = kx −1 (k > 0) 与曲线y = f(x) 的交点个数．",
+  "options": [],
+  "answer": "(1) 2 m 、1 n ",
+  "rubric": [],
+  "analysis": "(2)f x 有两个极值点\n(3)交点个数为1\n【分析】（1）借助导数的几何意义可得\n2 1 4 f e、\n2 1 1 4 f e，计算即可得解；\n（2）求导得到f x后，再利用导数研究函数f x单调性，即可得f x变号零点个数，即可得f x 极值点个数；\n（3）构造函数\n2 1 2 4 1 x h x x x e kx，利用导数计算可得2 h x g x k，再分2 2ln 2 k 及0 2 2ln 2 k\n进行讨论，当2 2ln 2 k ，结合（2）中所得可得h x 在R 上单调递减，结合零点存在性定理即可得h x 在R 上\n零点个数，即可得1 0 y kx k与f x 交点个数；当0 2 2ln 2 k时，可得0 h x有两个实根，分别设为3x 、\n4x ，且3 4 x x，则得h x 单调性，计算可得3 0 h x、4 0 h x，再利用零点存在性定理即可得h x 在R 上零点\n个数，即可得1 0 y kx k与f x 交点个数.\n【详解】（1）\n1 2 4 nx f x x m ne，则\n1 2 1 2 4 4 n f m ne e，\n\n2 1 2 2\n8 4 1 1 4 1 4 n e f m e e e\n，又nZ ，解得\n2 1 m n\n\n；\n（2）由（1）得\n2 1 2 4 x f x x x e ，则1 1 2 2 4 2 1 2 x x f x x e x e，\n令\n1 1 2 x g x x e ，则\n1 1 2 x g x e ，\n令\n1 1 2 0 x g x e ，解得1 ln 2 x ，\n则当,1 ln 2 x时，0 g x，当1 ln 2, x时，0 g x，\n故g x 在,1 ln 2上单调递增，在1 ln 2, 上单调递减，\n又\nln2 1 ln2 1 ln2 1 2 1 ln2 0 g e，\n\n2 2 1 1 1 2 2 0 g e e，\n0 1 1 1 2 0 g e，\n故存在1 1,1 ln2 x，使得1 0 f x，且有1 0 f ，\n则当1, 1, x x时，0 f x，当1,1 x x时，0 f x，\n故f x 在1, x、1, 上单调递减，在1,1 x上单调递增，\n故…（后略，见原卷）",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "导数",
+   "函数与方程"
+  ],
+  "needsFigure": false
+ },
+ {
+  "id": "math-2026-bj-21",
+  "subject": "数学",
+  "year": 2026,
+  "paper": "北京卷",
+  "questionNo": 21,
+  "type": "解答",
+  "knowledge": [
+   "排列组合"
+  ],
+  "difficulty": "中",
+  "stem": "（本小题15 分）\n设A 是如下形式的m 行n 列的数表：\na11 a12· · ·a1n\na21 a22· · ·a2n\n............\nam1 am2· · ·amn\n其中位于第i 行第j 列的数记为aij，且aij ∈{−1, 1} (i = 1, 2, · · · , m; j = 1, 2, · · · , n)．若对任意的k, l ∈{1, 2, · · · , m} 和p, q ∈{1, 2, · · · , n}，当l > k, q > p 且(l −k) −(q −p) ∈{−2, 2} 时，均有akp + akq + alp + alq = 0，则称数表A 具有性质P．\n( I ) 分别判断数表A1 和A2 是否具有性质P：（只需写出结论）\nA1 =1 1-1 1\n-1 1-1 1 A2 =\n1-1 1-1\n1 1-1-1\n-1 1 1 1\n( II ) 当m = 4, n = 5 时，若数表A 具有性质P，求A 中1 的个数的最大值；\n(III) 当m = n = 6 时，若数表A 具有性质P，且a11 = 1，证明：\naij = ai1a1j(i = 1, 2, · · · , 6; j = 1, 2, · · · , 6)",
+  "options": [],
+  "answer": "(1)数表1A 不具有性质P ，数表2 A 具有性质P ；",
+  "rubric": [],
+  "analysis": "(2)12\n(3)性质P 中的四个数都属于1,1，且四个数的和为0 ，所以其中恰有两个1和两个1．\n因此，对任意满足性质P 下标条件的四个位置，都有1 ij iq pj pq a a a a①，\n对1,2,,6 i ，1,2,,5 j ，令,\n1. ij ij i j c a a\n先取行距为3、列距为1的矩形．\n由①，对1,2,3 i 及1,2,,5 j ，有3,\n1. ij i j c c \n由于3,, 1,1 ij i j c c ，所以3, i j ij c c\n②，\n下面比较第1行与第2 行的c 值．\n对1,2,3,4 j ，取第1、5行和第j 、2 j 列．\n此时行距为4 ，列距为2 ，由①得1 1, 1 5 5, 1\n1. j j j j c c c c\n由②知5 2 j j c c，故1 2 1, 1 2, 1 1 j j j j c c c c③，\n令1\n2 . j j j d c c\n则由③得1 1 j j d d ，所以1 2 3 4\n5. d d d d d\n再取第1、2 行和第1、4 列．\n此时行距为1，列距为3，由①得11 12 13 21 22 23 1, c c c c c c即1 2 3\n1. d d d \n由于1 2 3 d d d且1 1,1 d ，所以1 1 d ．\n从而1 2 1,2,,5 j j c c j\n④，\n同理，取第2 、6 行和相距2 的两列，再取第2 、3行和相距3的两列，可得2 3 1,2,,5 j j c c j\n⑤，\n结合②、④、⑤，可知对于每个1,2,,5 j ，都有1 2 6 j j j c c c\n⑥，\n当1 j 时，由11 1 a，显然有1 1 11. i i a a a\n当2 j 时，由⑥，由中间因子均成对出现，且\n2 1 ik a，有1 1 2 2 3, 1 1 2,\n1. i ij i i i i i j ij i i i j a a a a a a a a c c c\n再由⑥，1 2, 1 11 12 1, 1 11 1\n1 . i i i j j j j c c c c c c a a a\n两边同乘1ia ，并利用2 1 1 ia ，得1 1 . ij i j a a a\n命题得证．\n【分析】（1）性质P 的下标约束条件，选取符合要求的四元组代入验证，若存在不满足和为0 的组合则不具有性质\nP ，反之则具有性质P .\n（2）由性质P 的和约束推导行列符号的等价乘积约束，确定每行1 的最大可行数量，结合行之间的符号交替规律\n计算总1 的个数的上界，构造符合条件的实例证明上界可达.\n（…（后略，见原卷）",
+  "source": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）",
+  "sourceUrl": "https://github.com/NageLeaa/kun/tree/main/北京高考真题/Word版/2026",
+  "verified": false,
+  "tags": [
+   "排列组合"
+  ],
+  "needsFigure": false
+ }
+]

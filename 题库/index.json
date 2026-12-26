@@ -1,0 +1,277 @@
+{
+ "name": "北京高考真题题库（2011-2026 可选年份 · 按题拆解）",
+ "desc": "由 kun 仓库「北京高考真题/Word版」33 份 docx 逐题拆解生成；数学物理公式在 PDF→Word 转换中有失真，公式题需对照原卷。",
+ "updated": "2026-12-26",
+ "schema": "每题字段：id/year/subject/questionNo/type/stem/options/answer/analysis/knowledge/verified/source/needsFigure",
+ "verifiedRule": "verified=false 表示答案是从卷面自动匹配的，未人工核对；调用方默认只检索 verified=true",
+ "total": 629,
+ "verified": 253,
+ "subjects": {
+  "语文": {
+   "count": 98,
+   "verified": 67
+  },
+  "数学": {
+   "count": 104,
+   "verified": 10
+  },
+  "英语": {
+   "count": 127,
+   "verified": 56
+  },
+  "物理": {
+   "count": 100,
+   "verified": 13
+  },
+  "化学": {
+   "count": 95,
+   "verified": 28
+  },
+  "生物": {
+   "count": 105,
+   "verified": 79
+  }
+ },
+ "papers": [
+  {
+   "year": 2026,
+   "subject": "化学",
+   "file": "化学.json",
+   "count": 19,
+   "verified": 0,
+   "srcFile": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2026,
+   "subject": "数学",
+   "file": "数学.json",
+   "count": 21,
+   "verified": 2,
+   "srcFile": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2026,
+   "subject": "物理",
+   "file": "物理.json",
+   "count": 20,
+   "verified": 0,
+   "srcFile": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2026,
+   "subject": "生物",
+   "file": "生物.json",
+   "count": 21,
+   "verified": 0,
+   "srcFile": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2026,
+   "subject": "英语",
+   "file": "英语.json",
+   "count": 10,
+   "verified": 0,
+   "srcFile": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2026,
+   "subject": "语文",
+   "file": "语文.json",
+   "count": 21,
+   "verified": 21,
+   "srcFile": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2025,
+   "subject": "化学",
+   "file": "化学.json",
+   "count": 19,
+   "verified": 9,
+   "srcFile": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2025,
+   "subject": "数学",
+   "file": "数学.json",
+   "count": 21,
+   "verified": 1,
+   "srcFile": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2025,
+   "subject": "物理",
+   "file": "物理.json",
+   "count": 20,
+   "verified": 13,
+   "srcFile": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2025,
+   "subject": "生物",
+   "file": "生物.json",
+   "count": 21,
+   "verified": 20,
+   "srcFile": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2025,
+   "subject": "英语",
+   "file": "英语.json",
+   "count": 29,
+   "verified": 26,
+   "srcFile": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2025,
+   "subject": "语文",
+   "file": "语文.json",
+   "count": 25,
+   "verified": 21,
+   "srcFile": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2024,
+   "subject": "化学",
+   "file": "化学.json",
+   "count": 19,
+   "verified": 8,
+   "srcFile": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2024,
+   "subject": "数学",
+   "file": "数学.json",
+   "count": 21,
+   "verified": 1,
+   "srcFile": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2024,
+   "subject": "物理",
+   "file": "物理.json",
+   "count": 20,
+   "verified": 0,
+   "srcFile": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2024,
+   "subject": "生物",
+   "file": "生物.json",
+   "count": 21,
+   "verified": 21,
+   "srcFile": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2024,
+   "subject": "英语",
+   "file": "英语.json",
+   "count": 28,
+   "verified": 0,
+   "srcFile": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2024,
+   "subject": "语文",
+   "file": "语文.json",
+   "count": 4,
+   "verified": 4,
+   "srcFile": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2023,
+   "subject": "化学",
+   "file": "化学.json",
+   "count": 19,
+   "verified": 11,
+   "srcFile": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2023,
+   "subject": "数学",
+   "file": "数学.json",
+   "count": 21,
+   "verified": 1,
+   "srcFile": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2023,
+   "subject": "物理",
+   "file": "物理.json",
+   "count": 20,
+   "verified": 0,
+   "srcFile": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2023,
+   "subject": "生物",
+   "file": "生物.json",
+   "count": 21,
+   "verified": 19,
+   "srcFile": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2023,
+   "subject": "英语",
+   "file": "英语.json",
+   "count": 29,
+   "verified": 23,
+   "srcFile": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2023,
+   "subject": "语文",
+   "file": "语文.json",
+   "count": 25,
+   "verified": 21,
+   "srcFile": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2022,
+   "subject": "化学",
+   "file": "化学.json",
+   "count": 19,
+   "verified": 0,
+   "srcFile": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2022,
+   "subject": "数学",
+   "file": "数学.json",
+   "count": 20,
+   "verified": 5,
+   "srcFile": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2022,
+   "subject": "物理",
+   "file": "物理.json",
+   "count": 20,
+   "verified": 0,
+   "srcFile": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2022,
+   "subject": "生物",
+   "file": "生物.json",
+   "count": 21,
+   "verified": 19,
+   "srcFile": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2022,
+   "subject": "英语",
+   "file": "英语.json",
+   "count": 31,
+   "verified": 7,
+   "srcFile": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）"
+  },
+  {
+   "year": 2022,
+   "subject": "语文",
+   "file": "语文.json",
+   "count": 23,
+   "verified": 0,
+   "srcFile": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）"
+  }
+ ]
+}
