@@ -4,21 +4,21 @@
  "updated": "2026-12-26",
  "schema": "每题字段：id/year/subject/questionNo/type/stem/options/answer/answerPending/answerSource/analysis/knowledge/verified/source/needsFigure",
  "verifiedRule": "verified=true 表示题干与选项结构完整可用；answerPending=true 表示原卷没给答案，使用时由 AI 现场计算并用 bank_save_answer 回写；answerSource=official/ai/pending",
- "total": 675,
- "verified": 662,
- "pending": 175,
+ "total": 745,
+ "verified": 732,
+ "pending": 127,
  "subjects": {
   "语文": {
-   "count": 119,
-   "verified": 114
+   "count": 121,
+   "verified": 116
   },
   "数学": {
    "count": 104,
    "verified": 103
   },
   "英语": {
-   "count": 152,
-   "verified": 152
+   "count": 220,
+   "verified": 220
   },
   "物理": {
    "count": 100,
@@ -70,16 +70,16 @@
    "year": 2026,
    "subject": "英语",
    "file": "英语.json",
-   "count": 20,
-   "verified": 20,
+   "count": 44,
+   "verified": 44,
    "srcFile": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）"
   },
   {
    "year": 2026,
    "subject": "语文",
    "file": "语文.json",
-   "count": 21,
-   "verified": 21,
+   "count": 22,
+   "verified": 22,
    "srcFile": "kun/北京高考真题/Word版/2026（docx 转换稿，未经人工逐题核对）"
   },
   {
@@ -118,8 +118,8 @@
    "year": 2025,
    "subject": "英语",
    "file": "英语.json",
-   "count": 39,
-   "verified": 39,
+   "count": 44,
+   "verified": 44,
    "srcFile": "kun/北京高考真题/Word版/2025（docx 转换稿，未经人工逐题核对）"
   },
   {
@@ -166,8 +166,8 @@
    "year": 2024,
    "subject": "英语",
    "file": "英语.json",
-   "count": 28,
-   "verified": 28,
+   "count": 44,
+   "verified": 44,
    "srcFile": "kun/北京高考真题/Word版/2024（docx 转换稿，未经人工逐题核对）"
   },
   {
@@ -214,8 +214,8 @@
    "year": 2023,
    "subject": "英语",
    "file": "英语.json",
-   "count": 34,
-   "verified": 34,
+   "count": 44,
+   "verified": 44,
    "srcFile": "kun/北京高考真题/Word版/2023（docx 转换稿，未经人工逐题核对）"
   },
   {
@@ -262,16 +262,16 @@
    "year": 2022,
    "subject": "英语",
    "file": "英语.json",
-   "count": 31,
-   "verified": 31,
+   "count": 44,
+   "verified": 44,
    "srcFile": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）"
   },
   {
    "year": 2022,
    "subject": "语文",
    "file": "语文.json",
-   "count": 23,
-   "verified": 22,
+   "count": 24,
+   "verified": 23,
    "srcFile": "kun/北京高考真题/Word版/2022（docx 转换稿，未经人工逐题核对）"
   }
  ]
