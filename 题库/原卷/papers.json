@@ -1,0 +1,302 @@
+[
+ {
+  "year": 2022,
+  "subject": "语文",
+  "file": "2022-语文.pdf",
+  "pages": 10,
+  "kb": 752,
+  "textLayer": true,
+  "sourceName": "2022北京高考语文试题及答案841.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20251010/2022北京高考语文试题及答案841.pdf"
+ },
+ {
+  "year": 2022,
+  "subject": "数学",
+  "file": "2022-数学.pdf",
+  "pages": 12,
+  "kb": 1150,
+  "textLayer": true,
+  "sourceName": "2022北京高考数学试题及答案821.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20251010/2022北京高考数学试题及答案821.pdf"
+ },
+ {
+  "year": 2022,
+  "subject": "英语",
+  "file": "2022-英语.pdf",
+  "pages": 10,
+  "kb": 425,
+  "textLayer": true,
+  "sourceName": "2022北京高考英语试题及答案267.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20251010/2022北京高考英语试题及答案267.pdf"
+ },
+ {
+  "year": 2022,
+  "subject": "物理",
+  "file": "2022-物理.pdf",
+  "pages": 12,
+  "kb": 824,
+  "textLayer": true,
+  "sourceName": "2022北京高考物理试题及答案867.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20251010/2022北京高考物理试题及答案867.pdf"
+ },
+ {
+  "year": 2022,
+  "subject": "化学",
+  "file": "2022-化学.pdf",
+  "pages": 13,
+  "kb": 880,
+  "textLayer": true,
+  "sourceName": "2022北京高考化学试题及答案798.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20251010/2022北京高考化学试题及答案798.pdf"
+ },
+ {
+  "year": 2022,
+  "subject": "生物",
+  "file": "2022-生物.pdf",
+  "pages": 12,
+  "kb": 1411,
+  "textLayer": false,
+  "sourceName": "2022北京高考生物试题及答案713.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20251010/2022北京高考生物试题及答案713.pdf"
+ },
+ {
+  "year": 2023,
+  "subject": "语文",
+  "file": "2023-语文.pdf",
+  "pages": 14,
+  "kb": 663,
+  "textLayer": true,
+  "sourceName": "2023年北京高考语文真题及参考答案349.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20230810/2023年北京高考语文真题及参考答案349.pdf"
+ },
+ {
+  "year": 2023,
+  "subject": "数学",
+  "file": "2023-数学.pdf",
+  "pages": 26,
+  "kb": 2232,
+  "textLayer": true,
+  "sourceName": "2023北京高考数学试题及答案734.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20251010/2023北京高考数学试题及答案734.pdf"
+ },
+ {
+  "year": 2023,
+  "subject": "英语",
+  "file": "2023-英语.pdf",
+  "pages": 12,
+  "kb": 181,
+  "textLayer": true,
+  "sourceName": "2023年北京卷英语真题及参考答案500.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20230810/2023年北京卷英语真题及参考答案500.pdf"
+ },
+ {
+  "year": 2023,
+  "subject": "物理",
+  "file": "2023-物理.pdf",
+  "pages": 10,
+  "kb": 568,
+  "textLayer": true,
+  "sourceName": "2023年高考北京卷物理真题及参考答案742.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20230705/2023年高考北京卷物理真题及参考答案742.pdf"
+ },
+ {
+  "year": 2023,
+  "subject": "化学",
+  "file": "2023-化学.pdf",
+  "pages": 14,
+  "kb": 1215,
+  "textLayer": true,
+  "sourceName": "2023年高考北京卷化学真题及参考答案172.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20230705/2023年高考北京卷化学真题及参考答案172.pdf"
+ },
+ {
+  "year": 2023,
+  "subject": "生物",
+  "file": "2023-生物.pdf",
+  "pages": 10,
+  "kb": 1990,
+  "textLayer": true,
+  "sourceName": "2023北京高考生物试题及答案959.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20251010/2023北京高考生物试题及答案959.pdf"
+ },
+ {
+  "year": 2024,
+  "subject": "语文",
+  "file": "2024-语文.pdf",
+  "pages": 15,
+  "kb": 767,
+  "textLayer": true,
+  "sourceName": "2024年北京卷语文280.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20240712/2024年北京卷语文280.pdf"
+ },
+ {
+  "year": 2024,
+  "subject": "数学",
+  "file": "2024-数学.pdf",
+  "pages": 11,
+  "kb": 663,
+  "textLayer": true,
+  "sourceName": "2024年北京高考数学真题及参考答案992.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20240612/2024年北京高考数学真题及参考答案992.pdf"
+ },
+ {
+  "year": 2024,
+  "subject": "英语",
+  "file": "2024-英语.pdf",
+  "pages": 28,
+  "kb": 768,
+  "textLayer": true,
+  "sourceName": "2024年高考北京卷英语真题及解析875.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20240701/2024年高考北京卷英语真题及解析875.pdf"
+ },
+ {
+  "year": 2024,
+  "subject": "物理",
+  "file": "2024-物理.pdf",
+  "pages": 26,
+  "kb": 2269,
+  "textLayer": true,
+  "sourceName": "2024年高考北京卷物理真题及解析472.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20240701/2024年高考北京卷物理真题及解析472.pdf"
+ },
+ {
+  "year": 2024,
+  "subject": "化学",
+  "file": "2024-化学.pdf",
+  "pages": 31,
+  "kb": 2367,
+  "textLayer": true,
+  "sourceName": "2024年高考北京卷化学真题及解析834.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20240701/2024年高考北京卷化学真题及解析834.pdf"
+ },
+ {
+  "year": 2024,
+  "subject": "生物",
+  "file": "2024-生物.pdf",
+  "pages": 13,
+  "kb": 901,
+  "textLayer": true,
+  "sourceName": "2024年北京高考真题生物试卷667.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20240712/2024年北京高考真题生物试卷667.pdf"
+ },
+ {
+  "year": 2025,
+  "subject": "语文",
+  "file": "2025-语文.pdf",
+  "pages": 10,
+  "kb": 1269,
+  "textLayer": true,
+  "sourceName": "2025北京高考语文试题及答案657.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20251010/2025北京高考语文试题及答案657.pdf"
+ },
+ {
+  "year": 2025,
+  "subject": "数学",
+  "file": "2025-数学.pdf",
+  "pages": 19,
+  "kb": 6006,
+  "textLayer": false,
+  "sourceName": "2025北京高考数学试题及答案269.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20251010/2025北京高考数学试题及答案269.pdf"
+ },
+ {
+  "year": 2025,
+  "subject": "英语",
+  "file": "2025-英语.pdf",
+  "pages": 18,
+  "kb": 1255,
+  "textLayer": true,
+  "sourceName": "2025北京高考英语试题及答案376.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20251010/2025北京高考英语试题及答案376.pdf"
+ },
+ {
+  "year": 2025,
+  "subject": "物理",
+  "file": "2025-物理.pdf",
+  "pages": 16,
+  "kb": 1798,
+  "textLayer": true,
+  "sourceName": "2025北京高考物理试题及答案896.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20251010/2025北京高考物理试题及答案896.pdf"
+ },
+ {
+  "year": 2025,
+  "subject": "化学",
+  "file": "2025-化学.pdf",
+  "pages": 21,
+  "kb": 2721,
+  "textLayer": true,
+  "sourceName": "2025北京高考化学试题及答案541.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20251010/2025北京高考化学试题及答案541.pdf"
+ },
+ {
+  "year": 2025,
+  "subject": "生物",
+  "file": "2025-生物.pdf",
+  "pages": 19,
+  "kb": 1712,
+  "textLayer": true,
+  "sourceName": "2025北京高考生物试题及答案462.pdf",
+  "url": "https://img.gaokaozhitongche.com/newsexam/20251010/2025北京高考生物试题及答案462.pdf"
+ },
+ {
+  "year": 2026,
+  "subject": "语文",
+  "file": "2026-语文.pdf",
+  "pages": 13,
+  "kb": 451,
+  "textLayer": true,
+  "sourceName": "",
+  "url": ""
+ },
+ {
+  "year": 2026,
+  "subject": "数学",
+  "file": "2026-数学.pdf",
+  "pages": 33,
+  "kb": 7120,
+  "textLayer": true,
+  "sourceName": "精品解析：2026年高考北京卷数学高考真题网络_收集版原卷版_20260903131227yhlD.pdf",
+  "url": "https://img.gaokaozhitongche.com/resource/2026090321/%E7%B2%BE%E5%93%81%E8%A7%A3%E6%9E%90%EF%BC%9A2026%E5%B9%B4%E9%AB%98%E8%80%83%E5%8C%97%E4%BA%AC%E5%8D%B7%E6%95%B0%E5%AD%A6%E9%AB%98%E8%80%83%E7%9C%9F%E9%A2%98%E7%BD%91%E7%BB%9C_%E6%94%B6%E9%9B%86%E7%89%88%E5%8E%9F%E5%8D%B7%E7%89%88_20260903131227yhlD.pdf"
+ },
+ {
+  "year": 2026,
+  "subject": "英语",
+  "file": "2026-英语.pdf",
+  "pages": 14,
+  "kb": 513,
+  "textLayer": true,
+  "sourceName": "",
+  "url": ""
+ },
+ {
+  "year": 2026,
+  "subject": "物理",
+  "file": "2026-物理.pdf",
+  "pages": 26,
+  "kb": 1498,
+  "textLayer": true,
+  "sourceName": "2026年高考北京卷物理高考真题awfW.pdf",
+  "url": "https://img.gaokaozhitongche.com/resource/2026081908/2026%E5%B9%B4%E9%AB%98%E8%80%83%E5%8C%97%E4%BA%AC%E5%8D%B7%E7%89%A9%E7%90%86%E9%AB%98%E8%80%83%E7%9C%9F%E9%A2%98awfW.pdf"
+ },
+ {
+  "year": 2026,
+  "subject": "化学",
+  "file": "2026-化学.pdf",
+  "pages": 11,
+  "kb": 564,
+  "textLayer": true,
+  "sourceName": "2026年高考北京卷化学高考真题答案版dNU1.pdf",
+  "url": "https://img.gaokaozhitongche.com/resource/2026073022/2026%E5%B9%B4%E9%AB%98%E8%80%83%E5%8C%97%E4%BA%AC%E5%8D%B7%E5%8C%96%E5%AD%A6%E9%AB%98%E8%80%83%E7%9C%9F%E9%A2%98%E7%AD%94%E6%A1%88%E7%89%88dNU1.pdf"
+ },
+ {
+  "year": 2026,
+  "subject": "生物",
+  "file": "2026-生物.pdf",
+  "pages": 18,
+  "kb": 1014,
+  "textLayer": true,
+  "sourceName": "",
+  "url": ""
+ }
+]
